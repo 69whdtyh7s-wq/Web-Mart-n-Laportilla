@@ -152,7 +152,12 @@ CSS_EXTRA = """
 .lang a{padding:.3rem .35rem;font:500 .68rem/1 var(--sans);letter-spacing:.14em;color:var(--muted)}
 .lang a[aria-current]{color:var(--fg);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--accent)}
 .lang a:hover{color:var(--fg)}
-.pk-hero{padding-block:clamp(3.5rem,9vw,6rem) clamp(2.5rem,6vw,4rem);border-top:0}
+.pk-hero{padding-block:0 clamp(2.5rem,6vw,4rem);overflow-x:clip;border-top:0}
+.pk-cover{display:block;width:100vw;max-width:none;margin:0 calc(50% - 50vw) 2rem;height:min(58vh,34rem);object-fit:cover;object-position:50% 30%}
+@media (min-width:860px){
+  .pk-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:3rem;align-items:center}
+  .pk-cover{order:2;width:100%;max-width:100%;height:auto;aspect-ratio:1;margin:0;object-position:55% 50%;border-radius:.6rem}
+}
 .pk-hero h1{margin:.9rem 0 .7rem;font:italic 500 clamp(3rem,8vw,5.5rem)/.95 var(--serif);letter-spacing:-.015em}
 .pk-hero h1 em{display:block;color:var(--accent)}
 .pk-sub{margin:0;font:500 .78rem/1.5 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--muted)}
@@ -191,6 +196,7 @@ CSS_EXTRA = """
 .pk-contact a:hover{color:var(--accent)}
 #contacto{padding-block:clamp(4.5rem,10vw,7rem)}#contacto .sh{justify-content:flex-start;text-align:left}
 .pk-foot{padding-block:2.5rem;border-top:1px solid var(--line);text-align:center}
+@media (min-width:860px){.pk-hero{padding-top:3rem}}
 @media (max-width:720px){
   .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
   .cred,.pk-photos,.pk-contact{grid-template-columns:1fr}
@@ -308,6 +314,9 @@ def build_page(lang):
 <main>
 <section class="pk-hero">
   <div class="wrap">
+    <div class="pk-top">
+    <img class="pk-cover" src="/img/prensa/martin-laportilla-exterior-web.jpg" alt="{EA(PHOTO_ALT[lang][0])}" width="2400" height="1602" fetchpriority="high">
+    <div>
     <span class="label">{E(t['eyebrow'])}</span>
     <h1>Martín <em>Laportilla</em></h1>
     <p class="pk-sub">{E(t['sub'])}</p>
@@ -315,6 +324,8 @@ def build_page(lang):
       <a class="btn solid" href="{t['pdf_file']}" download>{E(t['pdf'])}</a>
       <a class="btn" href="#fotos">{E(t['photos_btn'])}</a>
       <a class="btn" href="#contacto">{E(t['contact_btn'])}</a>
+    </div>
+    </div>
     </div>
     <div class="facts">{facts}</div>
   </div>
