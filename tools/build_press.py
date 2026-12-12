@@ -216,9 +216,10 @@ def build_page(lang):
     facts = ''.join('<div><b>%s</b><span>%s</span></div>' % (E(a), E(b)) for a, b in t['facts'])
     full = '\n'.join('<p%s>%s</p>' % (' class="lead"' if i == 0 else '', E(p)) for i, p in enumerate(BIO[lang]))
     cred = ''.join('<div><h3 class="label">%s</h3><ul>%s</ul></div>' % (E(h), ''.join('<li>%s</li>' % E(n) for n in names)) for h, names in t['cred'])
+    vids = [v for v in VIDEOS if yt_id(v.get('youtube'))]
     videos = ''.join(
-        '<a class="video" href="https://www.youtube.com/watch?v=%s" target="_blank" rel="noopener"><div class="thumb" style="background-image:url(\'https://i.ytimg.com/vi/%s/hqdefault.jpg\'),linear-gradient(135deg,#d9cfbd,#c9bca6);background-size:cover;background-position:center"><i aria-hidden="true">▶</i></div><h3>%s</h3></a>'
-        % (yt_id(v['youtube']), yt_id(v['youtube']), E(v['titulo'])) for v in VIDEOS if yt_id(v.get('youtube')))
+        '<a class="video" href="https://www.youtube.com/watch?v=%s" target="_blank" rel="noopener"><div class="thumb" style="background-image:%surl(\'https://i.ytimg.com/vi/%s/hqdefault.jpg\'),linear-gradient(135deg,#d9cfbd,#c9bca6);background-size:cover;background-position:center"><i aria-hidden="true">▶</i></div><h3>%s</h3></a>'
+        % (yt_id(v['youtube']), ("url('https://i.ytimg.com/vi/%s/maxresdefault.jpg')," % yt_id(v['youtube'])) if i == 0 else '', yt_id(v['youtube']), E(v['titulo'])) for i, v in enumerate(vids))
     tracks = ''
     for m in TRACKS:
         links = []
@@ -436,6 +437,8 @@ def pdf_html(lang):
     gear = strip(g['baj']) + strip(g['son'])
     photo = (ROOT / 'img/prensa/vista-exterior.jpg').as_uri()
     jaco_t = T[lang]
+    v0 = next((v for v in VIDEOS if yt_id(v.get('youtube'))), None)
+    vid_html = ('<div class="sect vid"><h2>%s</h2><p><a href="https://youtu.be/%s">▶ %s</a><br><span>youtu.be/%s</span></p></div>' % ('Vídeo' if lang == 'es' else 'Video', yt_id(v0['youtube']), E(v0['titulo']), yt_id(v0['youtube']))) if v0 else ''
     page_url = SITE + ('/prensa/' if lang == 'es' else '/en/press/')
     qr = qr_uri(page_url)
     qr_label = 'Dossier completo, vídeos y fotos' if lang == 'es' else 'Full press kit, videos and photos'
@@ -445,7 +448,7 @@ def pdf_html(lang):
 *{{box-sizing:border-box}}
 html,body{{margin:0;padding:0}}
 body{{width:210mm;height:297mm;overflow:hidden;background:#ece5d8;color:#2a2620;font:400 8.6pt/1.45 'Work Sans',sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
-.photo{{height:48mm;background:url('{photo}') 50% 10%/cover}}
+.photo{{height:44mm;background:url('{photo}') 50% 10%/cover}}
 .in{{padding:7mm 14mm 0}}
 .top{{display:flex;justify-content:space-between;align-items:flex-end;gap:8mm}}
 .eyebrow{{font:500 7pt/1 'Work Sans';letter-spacing:.26em;text-transform:uppercase;color:#6f6758}}
@@ -458,17 +461,18 @@ h1 em{{display:block;color:#5f6b3a}}
 .facts span{{display:block;margin-top:1mm;font:500 6pt/1.3 'Work Sans';letter-spacing:.14em;text-transform:uppercase;color:#6f6758}}
 .cols{{display:grid;grid-template-columns:1.18fr 1fr;gap:9mm}}
 h2{{margin:0 0 2mm;font:500 6.6pt/1 'Work Sans';letter-spacing:.22em;text-transform:uppercase;color:#6f6758}}
-.sect{{margin-bottom:4mm}}
+.sect{{margin-bottom:3.4mm}}
 .lead{{margin:0 0 3mm;font:400 10.3pt/1.5 'Fraunces',serif}}
 .cred p{{margin:0 0 1.6mm;font-size:8pt;line-height:1.45}}
 .cred b{{display:block;font:600 6.4pt/1.5 'Work Sans';letter-spacing:.14em;text-transform:uppercase;color:#5f6b3a}}
 ul{{list-style:none;margin:0;padding:0}}
-.proj li{{padding:1.1mm 0;border-bottom:.2mm solid #d3c8b5;line-height:1.3}}
+.proj li{{padding:.8mm 0;border-bottom:.2mm solid #d3c8b5;line-height:1.3}}
 .proj b{{display:block;font:500 9pt/1.2 'Fraunces',serif}}
 .proj span{{color:#5f6b3a;font:500 5.9pt/1.4 'Work Sans';letter-spacing:.1em;text-transform:uppercase}}
 .proj i{{font-style:normal;color:#6f6758;font-size:6.6pt}}
 .gear li{{padding:.7mm 0;border-bottom:.2mm solid #d3c8b5;font-size:7.4pt;line-height:1.3}}
 .gear li span{{display:inline-block;min-width:19mm;font:500 6pt/1.4 'Work Sans';letter-spacing:.12em;text-transform:uppercase;color:#6f6758}}
+.vid p{{margin:0;font:500 8pt/1.45 'Work Sans'}}.vid a{{color:#2a2620;text-decoration:none;font-family:'Fraunces',serif;font-size:9pt}}.vid span{{color:#6f6758;font-size:7pt}}
 .jaco{{margin-top:3mm;padding:3mm 3.5mm;background:#e3dacb;border-radius:1.5mm;font-size:7.8pt;line-height:1.45}}
 .jaco b{{display:block;font:500 10pt/1.2 'Fraunces',serif;margin-bottom:.8mm}}
 .foot{{position:absolute;left:0;right:0;bottom:0;padding:5mm 14mm;align-items:center;background:#2a2620;color:#ece5d8;display:flex;justify-content:space-between;gap:6mm;font:500 7.4pt/1.4 'Work Sans';letter-spacing:.04em}}
@@ -490,6 +494,7 @@ ul{{list-style:none;margin:0;padding:0}}
   <div>
    <div class="sect"><h2>{E(t['h_proj'])}</h2><ul class="proj">{proj}</ul></div>
    <div class="sect"><h2>{E(t['h_gear'])}</h2><ul class="gear">{gear}</ul></div>
+   {vid_html}
   </div>
  </div>
 </div>

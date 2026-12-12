@@ -158,6 +158,7 @@ h3{margin:0;font:400 1.4rem/1.2 var(--serif)}
 
 /* vídeos */
 .videos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 1.5rem}
+.videos .video:first-child{grid-column:1/-1}
 .video{display:grid;gap:.75rem;min-width:0}
 .thumb{aspect-ratio:16/9;max-width:100%;background:linear-gradient(135deg,#d9cfbd,#c9bca6);display:grid;place-items:center;transition:opacity .2s}
 .thumb i{width:3rem;height:3rem;border:1px solid var(--fg);background:rgba(236,229,216,.8);color:var(--fg);border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:.8rem;padding-left:.15rem}
@@ -454,6 +455,7 @@ html.js .sh.in::after{animation:lineGrow 1s .35s cubic-bezier(.22,.61,.36,1) for
     </div>
     <h3 class="sub sub-v"><span data-i18n="mus_videos">Vídeos</span></h3>
     <div class="videos">
+      <a class="video" href="https://www.youtube.com/watch?v=i6rLCBy_azo" target="_blank" rel="noopener" data-yt="i6rLCBy_azo"><div class="thumb" style="background-image:url('https://i.ytimg.com/vi/i6rLCBy_azo/maxresdefault.jpg'),url('https://i.ytimg.com/vi/i6rLCBy_azo/hqdefault.jpg'),linear-gradient(135deg,#d9cfbd,#c9bca6);background-size:cover;background-position:center"><i aria-hidden="true">▶</i></div><h3>Cannonball Adderley · Solo transcription</h3></a>
       <a class="video" href="https://www.youtube.com/watch?v=_Y9FP8bPt90" target="_blank" rel="noopener" data-yt="_Y9FP8bPt90"><div class="thumb" style="background-image:url('https://i.ytimg.com/vi/_Y9FP8bPt90/hqdefault.jpg'),linear-gradient(135deg,#d9cfbd,#c9bca6);background-size:cover;background-position:center"><i aria-hidden="true">▶</i></div><h3>Guillermo Calliero · Milonjazz con Paquito D'Rivera</h3></a>
       <a class="video" href="https://www.youtube.com/watch?v=rFVY3guretA" target="_blank" rel="noopener" data-yt="rFVY3guretA"><div class="thumb" style="background-image:url('https://i.ytimg.com/vi/rFVY3guretA/hqdefault.jpg'),linear-gradient(135deg,#d9cfbd,#c9bca6);background-size:cover;background-position:center"><i aria-hidden="true">▶</i></div><h3>Saulo · Não Precisa Mudar</h3></a>
       <a class="video" href="https://www.youtube.com/watch?v=5zkQnwMKlJU" target="_blank" rel="noopener" data-yt="5zkQnwMKlJU"><div class="thumb" style="background-image:url('https://i.ytimg.com/vi/5zkQnwMKlJU/hqdefault.jpg'),linear-gradient(135deg,#d9cfbd,#c9bca6);background-size:cover;background-position:center"><i aria-hidden="true">▶</i></div><h3>Portrait of Jaco</h3></a>
@@ -901,8 +903,8 @@ window.IG = {
     var items = d.map(function(v){ return {id: ytId(v.youtube), t: v.titulo}; }).filter(function(v){ return v.id; });
     var now = Array.prototype.map.call(box.querySelectorAll('.video'), function(a){ return a.dataset.yt + '|' + a.querySelector('h3').textContent; }).join('\n');
     if (now === items.map(function(v){ return v.id + '|' + v.t; }).join('\n')) return;
-    box.innerHTML = items.map(function(v){
-      return '<a class="video" href="https://www.youtube.com/watch?v=' + v.id + '" target="_blank" rel="noopener" data-yt="' + v.id + '"><div class="thumb" style="background-image:url(\'https://i.ytimg.com/vi/' + v.id + '/hqdefault.jpg\'),linear-gradient(135deg,#d9cfbd,#c9bca6);background-size:cover;background-position:center"><i aria-hidden="true">▶</i></div><h3>' + esc(v.t) + '</h3></a>';
+    box.innerHTML = items.map(function(v, i){
+      return '<a class="video" href="https://www.youtube.com/watch?v=' + v.id + '" target="_blank" rel="noopener" data-yt="' + v.id + '"><div class="thumb" style="background-image:' + (i === 0 ? 'url(\'https://i.ytimg.com/vi/' + v.id + '/maxresdefault.jpg\'),' : '') + 'url(\'https://i.ytimg.com/vi/' + v.id + '/hqdefault.jpg\'),linear-gradient(135deg,#d9cfbd,#c9bca6);background-size:cover;background-position:center"><i aria-hidden="true">▶</i></div><h3>' + esc(v.t) + '</h3></a>';
     }).join('');
   });
 
