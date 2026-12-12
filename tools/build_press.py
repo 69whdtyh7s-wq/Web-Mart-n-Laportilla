@@ -144,8 +144,6 @@ def gear_cols(t):
 # ---------------------------------------------------------------- página web
 CSS_EXTRA = """
 /* press kit */
-.bar .logo{display:inline-flex;align-items:baseline;gap:.28em;white-space:nowrap}
-.bar .logo em{margin-left:0}
 .bar .nav{display:flex;gap:.5rem 1.4rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
 .bar .nav a{font:500 .7rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);transition:color .2s}
 .bar .nav a:hover,.bar .nav a[aria-current]{color:var(--fg)}
@@ -303,7 +301,7 @@ def build_page(lang):
 <body>
 <header class="bar">
   <div class="wrap">
-    <a class="logo" href="{t['home']}" aria-label="Martín Laportilla, {t['home_label'].lower()}">Martín <em>Laportilla</em></a>
+    <a class="logo" href="{t['home']}" aria-label="Martín Laportilla, {t['home_label'].lower()}"><span class="logo-mono" aria-hidden="true">M<em>L</em></span><span class="logo-name" aria-hidden="true">Martín <em>Laportilla</em></span></a>
     <ul class="nav">
       <li><a href="{t['home']}">{E(t['home_label'])}</a></li>
       <li><a href="#bio">{E(t['h_bio'])}</a></li>
@@ -429,6 +427,11 @@ def build_page(lang):
 <script>
 (function(){{
   document.querySelectorAll('.lang a').forEach(function(a){{ a.addEventListener('click', function(){{ try {{ localStorage.setItem('lang', a.dataset.lang); }} catch(e) {{}} }}); }});
+  var bar = document.querySelector('.bar'), h1 = document.querySelector('.pk-hero h1');
+  function check(){{ bar.classList.toggle('scrolled', h1.getBoundingClientRect().bottom < bar.offsetHeight + 8); }}
+  window.addEventListener('scroll', check, {{passive: true}});
+  window.addEventListener('resize', check);
+  check();
   var tabs = document.querySelectorAll('.player-tabs button');
   function sel(p){{
     tabs.forEach(function(t){{ t.setAttribute('aria-selected', t.dataset.p === p ? 'true' : 'false'); }});
