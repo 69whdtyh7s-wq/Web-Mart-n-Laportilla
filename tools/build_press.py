@@ -411,6 +411,15 @@ def font_face():
     return '\n'.join(faces)
 
 
+def qr_uri(url):
+    import qrcode, base64
+    q = qrcode.QRCode(border=1, box_size=10, error_correction=qrcode.constants.ERROR_CORRECT_M)
+    q.add_data(url); q.make(fit=True)
+    im = q.make_image(fill_color='#2a2620', back_color='#ece5d8')
+    buf = io.BytesIO(); im.save(buf, format='PNG')
+    return 'data:image/png;base64,' + base64.b64encode(buf.getvalue()).decode()
+
+
 def pdf_html(lang):
     t = T[lang]
     facts = ''.join('<div><b>%s</b><span>%s</span></div>' % (E(a), E(b)) for a, b in t['facts'])
@@ -427,6 +436,9 @@ def pdf_html(lang):
     gear = strip(g['baj']) + strip(g['son'])
     photo = (ROOT / 'img/prensa/vista-exterior.jpg').as_uri()
     jaco_t = T[lang]
+    page_url = SITE + ('/prensa/' if lang == 'es' else '/en/press/')
+    qr = qr_uri(page_url)
+    qr_label = 'Dossier completo, vídeos y fotos' if lang == 'es' else 'Full press kit, videos and photos'
     return f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><title>{E(t['title'])}</title><style>
 {font_face()}
 @page{{size:A4;margin:0}}
@@ -459,7 +471,10 @@ ul{{list-style:none;margin:0;padding:0}}
 .gear li span{{display:inline-block;min-width:19mm;font:500 6pt/1.4 'Work Sans';letter-spacing:.12em;text-transform:uppercase;color:#6f6758}}
 .jaco{{margin-top:3mm;padding:3mm 3.5mm;background:#e3dacb;border-radius:1.5mm;font-size:7.8pt;line-height:1.45}}
 .jaco b{{display:block;font:500 10pt/1.2 'Fraunces',serif;margin-bottom:.8mm}}
-.foot{{position:absolute;left:0;right:0;bottom:0;padding:5mm 14mm;background:#2a2620;color:#ece5d8;display:flex;justify-content:space-between;gap:6mm;font:500 7.4pt/1.4 'Work Sans';letter-spacing:.04em}}
+.foot{{position:absolute;left:0;right:0;bottom:0;padding:5mm 14mm;align-items:center;background:#2a2620;color:#ece5d8;display:flex;justify-content:space-between;gap:6mm;font:500 7.4pt/1.4 'Work Sans';letter-spacing:.04em}}
+.qr{{display:flex;align-items:center;gap:3mm;margin-left:auto}}
+.qr img{{width:17mm;height:17mm;border-radius:1mm;display:block}}
+.qr span{{max-width:24mm;font:500 6pt/1.4 'Work Sans';letter-spacing:.1em;text-transform:uppercase;color:#d9cba4}}
 .foot b{{font:500 6pt/1.4 'Work Sans';letter-spacing:.2em;text-transform:uppercase;color:#d9cba4;display:block}}
 </style></head><body>
 <div class="photo"></div>
@@ -483,6 +498,7 @@ ul{{list-style:none;margin:0;padding:0}}
  <div><b>{E(t['web'])}</b>martinlaportilla.com{'/en/' if lang == 'en' else ''}</div>
  <div><b>Instagram</b>@martinlaportilla</div>
  <div><b>YouTube</b>@martinchococo</div>
+ <div class="qr"><img src="{qr}" alt=""><span>{qr_label}</span></div>
 </div>
 </body></html>'''
 
