@@ -242,13 +242,17 @@ def build_page(lang):
             links.append('<a href="%s" target="_blank" rel="noopener">Apple Music</a>' % EA(ap))
         if links:
             tracks += '<li><span>%s</span><span>%s</span></li>' % (E(m['titulo']), ' &nbsp;·&nbsp; '.join(links))
+    lb = re.search(r'<div class="lb" id="lb" hidden>.*?</div>', src, re.S).group(0)
+    lb_js = next(x for x in re.findall(r'<script>.*?</script>', src, re.S) if "getElementById('lb')" in x)
+    if lang == 'en':
+        lb = lb.replace('"Cerrar"', '"Close"').replace('"Anterior"', '"Previous"').replace('"Siguiente"', '"Next"')
     g = gear_cols(t)
     photos = ''
     for i, (big, prev, kind) in enumerate(PHOTOS):
         w, h = dims(big)
         label = t['hires'] if kind == 'hi' else t['webres']
         tall = ' tall' if h > w else ''
-        photos += ('<figure class="pk-photo%s" style="margin:0"><a href="/%s" download><img src="/%s" alt="%s" loading="lazy"></a>'
+        photos += ('<figure class="pk-photo%s" style="margin:0"><a class="ph" href="/%s"><img src="/%s" alt="%s" loading="lazy"></a>'
                    '<figcaption class="pk-meta"><span>%s · %d×%d px · %.1f MB</span><a class="btn small" href="/%s" download>%s</a></figcaption></figure>'
                    % (tall, big, prev, EA(PHOTO_ALT[lang][i]), label, w, h, (ROOT / big).stat().st_size / 1048576, big, t['dl']))
     services = ''.join('<a class="btn small" href="%s">%s</a> ' % (u, E(n)) for n, u in t['services'])
@@ -423,6 +427,8 @@ def build_page(lang):
   }});
 }})();
 </script>
+{lb}
+{lb_js}
 {beacon}
 </body>
 </html>
