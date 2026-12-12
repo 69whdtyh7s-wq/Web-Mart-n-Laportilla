@@ -47,11 +47,11 @@ a:focus-visible,button:focus-visible{outline:1px solid var(--accent);outline-off
 /* menú */
 .bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .bar .wrap{display:flex;justify-content:space-between;align-items:center;gap:.75rem 1.5rem;flex-wrap:wrap;padding-block:1rem}
-.logo{display:inline-grid;align-items:baseline;font:400 1.6rem/1 var(--serif);letter-spacing:.02em;color:var(--fg);transition:color .2s;overflow:hidden;flex:none;padding:.35em .3em;margin:-.35em -.3em}
+.logo{display:inline-grid;align-items:center;font:400 1.6rem/1 var(--serif);letter-spacing:.02em;color:var(--fg);transition:color .2s;overflow:visible;flex:none;padding:.35em .3em;margin:-.35em -.3em}
 .logo > span{grid-area:1/1;white-space:nowrap;transition:opacity .6s cubic-bezier(.22,.61,.36,1),transform .7s cubic-bezier(.22,.61,.36,1)}
 .logo em{font-style:italic;color:var(--accent);margin-left:.02em}
-.logo-name{font-size:1.4rem;opacity:0;transform:translateY(105%)}
-.bar.scrolled .logo-mono{opacity:0;transform:translateY(-105%)}
+.logo-name{font-size:1.4rem;opacity:0;transform:translateY(45%)}
+.bar.scrolled .logo-mono{opacity:0;transform:translateY(-45%)}
 .bar.scrolled .logo-name{opacity:1;transform:none}
 .logo:hover{color:var(--accent)}
 .bar ul{display:flex;gap:.5rem 1.4rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
@@ -331,12 +331,6 @@ html.js .sh.in::after{animation:lineGrow 1s .35s cubic-bezier(.22,.61,.36,1) for
   .hero .hero-text{max-width:none;margin:0;padding:clamp(1.25rem,6vh,4rem) 3vw 0}
   .hero h1{font-size:clamp(2.8rem,min(7.6vw,13vh),6.5rem)}
   .hero p.tag{margin-bottom:1.4rem}
-}
-@media (max-width:720px){
-  .hero{display:block;aspect-ratio:auto;max-height:none;min-height:0}
-  .hero > img{position:static;display:block;height:auto;aspect-ratio:1;object-position:56% 50%}
-  .hero::after{display:none}
-  .hero .hero-text{padding-block:1.5rem 2rem}
 }
 
 /* press kit */
