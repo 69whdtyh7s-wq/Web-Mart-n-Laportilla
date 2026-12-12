@@ -355,6 +355,8 @@ html.js .sh.in::after{animation:lineGrow 1s .35s cubic-bezier(.22,.61,.36,1) for
 .tracklist li{display:flex;justify-content:space-between;gap:1rem;padding-block:.9rem;border-bottom:1px solid var(--line)}
 .tracklist a{color:var(--muted);font:500 .68rem/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase}
 .tracklist a:hover{color:var(--accent)}
+.pk-players{display:grid;gap:.75rem;max-width:44rem}
+.pk-players+.tracklist{max-width:44rem;margin-top:1.5rem}
 .pk-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 1.5rem}
 .pk-photo img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;background:var(--raise)}
 .pk-photo.tall img{object-position:50% 25%}
@@ -382,6 +384,7 @@ html.js .sh.in::after{animation:lineGrow 1s .35s cubic-bezier(.22,.61,.36,1) for
     <ul class="nav">
       <li><a href="/">Inicio</a></li>
       <li><a href="#bio">Biografía</a></li>
+      <li><a href="#musica">Música</a></li>
       <li><a href="#fotos">Fotos</a></li>
       <li><a href="#contacto">Contacto</a></li>
     </ul>
@@ -416,8 +419,8 @@ html.js .sh.in::after{animation:lineGrow 1s .35s cubic-bezier(.22,.61,.36,1) for
     <h3 class="label" style="margin-bottom:1.2rem">Biografía completa</h3>
     <div class="pk-full">
 <p class="lead">Bajista argentino afincado en España desde 1999. Su lenguaje une jazz, soul, pop, música brasileña y ritmos latinos, con un sonido marcado por la riqueza rítmica, la precisión y la sensibilidad.</p>
-<p>Ha tocado con artistas como Saulo Fernandes, Margareth Menezes, Paula Lima, Jair Oliveira, Gabriel Grossi, Aca Seca Trío, Andrés Beeuwsaert y Nella Rojas, y ha grabado junto a Paquito D'Rivera, Bobby Shew, Luis Salinas y Perico Sambeat, entre otros.</p>
-<p>En la escena española ha compartido escenario con Silvia Perez Cruz, Rita Payés, Marco Mezquida, Juan Gómez «Chicuelo», José Reinoso, Albert Bover, Ernesto Aurignac y Raynald Colom, por mencionar solo algunos. Hoy forma parte de varios proyectos en Barcelona, con los que actúa en festivales y clubes de todo el mundo.</p>
+<p>Ha tocado con artistas como Saulo Fernandes, Margareth Menezes, Paula Lima, Jair Oliveira, Gabriel Grossi, Aca Seca Trío, Andrés Beeuwsaert, Munir Hossn y Nella Rojas, y ha grabado junto a Paquito D'Rivera, Bobby Shew, Luis Salinas y Perico Sambeat, entre otros.</p>
+<p>En la escena española ha compartido escenario con Silvia Pérez Cruz, Rita Payés, Marco Mezquida, Juan Gómez «Chicuelo», José Reinoso, Albert Bover, Ernesto Aurignac y Raynald Colom, por mencionar solo algunos. Hoy forma parte de varios proyectos en Barcelona, con los que actúa en festivales y clubes de todo el mundo.</p>
 <p>En 2026 estrenó Portrait of Jaco, su proyecto propio dedicado a la música de Jaco Pastorius, junto a Lluc Casares, Antonio Mazzei, David Xirgu y Juan Berbín.</p>
 <p>Es artista oficial de D'Addario, referente mundial en cuerdas.</p>
     </div>
@@ -427,7 +430,7 @@ html.js .sh.in::after{animation:lineGrow 1s .35s cubic-bezier(.22,.61,.36,1) for
 <section id="colaboraciones">
   <div class="wrap">
     <div class="sh"><h2>Colaboraciones</h2></div>
-    <div class="cred"><div><h3 class="label">Ha tocado con</h3><ul><li>Saulo Fernandes</li><li>Margareth Menezes</li><li>Paula Lima</li><li>Jair Oliveira</li><li>Gabriel Grossi</li><li>Aca Seca Trío</li><li>Andrés Beeuwsaert</li><li>Nella Rojas</li></ul></div><div><h3 class="label">Ha grabado con</h3><ul><li>Paquito D'Rivera</li><li>Bobby Shew</li><li>Luis Salinas</li><li>Perico Sambeat</li></ul></div><div><h3 class="label">En la escena española</h3><ul><li>Silvia Pérez Cruz</li><li>Rita Payés</li><li>Marco Mezquida</li><li>Juan Gómez «Chicuelo»</li><li>José Reinoso</li><li>Albert Bover</li><li>Ernesto Aurignac</li><li>Raynald Colom</li></ul></div></div>
+    <div class="cred"><div><h3 class="label">Ha tocado con</h3><ul><li>Saulo Fernandes</li><li>Margareth Menezes</li><li>Paula Lima</li><li>Jair Oliveira</li><li>Gabriel Grossi</li><li>Aca Seca Trío</li><li>Andrés Beeuwsaert</li><li>Munir Hossn</li><li>Nella Rojas</li></ul></div><div><h3 class="label">Ha grabado con</h3><ul><li>Paquito D'Rivera</li><li>Bobby Shew</li><li>Luis Salinas</li><li>Perico Sambeat</li></ul></div><div><h3 class="label">En la escena española</h3><ul><li>Silvia Pérez Cruz</li><li>Rita Payés</li><li>Marco Mezquida</li><li>Juan Gómez «Chicuelo»</li><li>José Reinoso</li><li>Albert Bover</li><li>Ernesto Aurignac</li><li>Raynald Colom</li></ul></div></div>
   </div>
 </section>
 
@@ -449,11 +452,31 @@ html.js .sh.in::after{animation:lineGrow 1s .35s cubic-bezier(.22,.61,.36,1) for
   </div>
 </section>
 
+<section id="musica">
+  <div class="wrap">
+    <div class="sh"><h2>Música</h2></div>
+    <div class="player">
+      <div class="player-tabs" role="tablist">
+        <button type="button" role="tab" data-p="spotify" aria-selected="true">Spotify</button>
+        <button type="button" role="tab" data-p="apple" aria-selected="false">Apple Music</button>
+      </div>
+      <div class="pk-players">
+<iframe class="pl" data-p="spotify" title="Salsita for Luis – Spotify" src="https://open.spotify.com/embed/track/14lWyuqgdS9F3FSaZlF1I4?utm_source=generator" height="152" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe class="pl" data-p="apple" title="Salsita for Luis – Apple Music" data-src="https://embed.music.apple.com/es/album/salsita-for-luis-feat-federico-mazzanti-luis-salinas/1225576048?i=1225576577" height="175" allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" hidden></iframe>
+<iframe class="pl" data-p="spotify" title="For John and Pat – Spotify" src="https://open.spotify.com/embed/album/7aLXc3FjElkvrch3sq9MMg?utm_source=generator" height="152" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe class="pl" data-p="apple" title="For John and Pat – Apple Music" data-src="https://embed.music.apple.com/es/album/for-john-and-pat-feat-martin-laportilla-miguel-llamas/6804139034?i=6804139035" height="175" allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" hidden></iframe>
+<iframe class="pl" data-p="spotify" title="Young Coconut Water – Spotify" src="https://open.spotify.com/embed/track/1E7ZvkD99alLfB208P4mRo?utm_source=generator" height="152" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<iframe class="pl" data-p="apple" title="Young Coconut Water – Apple Music" data-src="https://embed.music.apple.com/es/album/young-coconut-water-feat-annie-goodchild-dave-bianchi/1407149168?i=1407150046" height="175" allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" hidden></iframe>
+      </div>
+      <ul class="tracklist" aria-label="Más temas"><li><span>Me enamoré</span><span><a href="https://open.spotify.com/track/0mEvUVkaXQ5gb956IjNMg2" target="_blank" rel="noopener">Spotify</a> &nbsp;·&nbsp; <a href="https://music.apple.com/es/album/me-enamor%C3%A9/1614890143?i=1614890148" target="_blank" rel="noopener">Apple Music</a></span></li><li><span>Tants de secrets</span><span><a href="https://open.spotify.com/track/4abadLse8UCGKeiHYuHrlv" target="_blank" rel="noopener">Spotify</a> &nbsp;·&nbsp; <a href="https://music.apple.com/es/album/tants-de-secrets/1766557252?i=1766557253" target="_blank" rel="noopener">Apple Music</a></span></li></ul>
+    </div>
+  </div>
+</section>
+
 <section id="videos">
   <div class="wrap">
     <div class="sh"><h2>Vídeos</h2></div>
     <div class="videos"><a class="video" href="https://www.youtube.com/watch?v=i6rLCBy_azo" target="_blank" rel="noopener"><div class="thumb" style="background-image:url('https://i.ytimg.com/vi/i6rLCBy_azo/maxresdefault.jpg'),url('https://i.ytimg.com/vi/i6rLCBy_azo/hqdefault.jpg'),linear-gradient(135deg,#d9cfbd,#c9bca6);background-size:cover;background-position:center"><i aria-hidden="true">▶</i></div><h3>Cannonball Adderley · Solo transcription</h3></a><a class="video" href="https://www.youtube.com/watch?v=_Y9FP8bPt90" target="_blank" rel="noopener"><div class="thumb" style="background-image:url('https://i.ytimg.com/vi/_Y9FP8bPt90/hqdefault.jpg'),linear-gradient(135deg,#d9cfbd,#c9bca6);background-size:cover;background-position:center"><i aria-hidden="true">▶</i></div><h3>Guillermo Calliero · Milonjazz con Paquito D'Rivera</h3></a><a class="video" href="https://www.youtube.com/watch?v=rFVY3guretA" target="_blank" rel="noopener"><div class="thumb" style="background-image:url('https://i.ytimg.com/vi/rFVY3guretA/hqdefault.jpg'),linear-gradient(135deg,#d9cfbd,#c9bca6);background-size:cover;background-position:center"><i aria-hidden="true">▶</i></div><h3>Saulo · Não Precisa Mudar</h3></a><a class="video" href="https://www.youtube.com/watch?v=5zkQnwMKlJU" target="_blank" rel="noopener"><div class="thumb" style="background-image:url('https://i.ytimg.com/vi/5zkQnwMKlJU/hqdefault.jpg'),linear-gradient(135deg,#d9cfbd,#c9bca6);background-size:cover;background-position:center"><i aria-hidden="true">▶</i></div><h3>Portrait of Jaco</h3></a><a class="video" href="https://www.youtube.com/watch?v=1S-htzWe93Q" target="_blank" rel="noopener"><div class="thumb" style="background-image:url('https://i.ytimg.com/vi/1S-htzWe93Q/hqdefault.jpg'),linear-gradient(135deg,#d9cfbd,#c9bca6);background-size:cover;background-position:center"><i aria-hidden="true">▶</i></div><h3>X Levy · Milagre dos Peixes (Barcelona Sessions)</h3></a><a class="video" href="https://www.youtube.com/watch?v=KHNFGHWi_EM" target="_blank" rel="noopener"><div class="thumb" style="background-image:url('https://i.ytimg.com/vi/KHNFGHWi_EM/hqdefault.jpg'),linear-gradient(135deg,#d9cfbd,#c9bca6);background-size:cover;background-position:center"><i aria-hidden="true">▶</i></div><h3>Rita Payés &amp; Lucía Fumero Quartet</h3></a><a class="video" href="https://www.youtube.com/watch?v=TAQ3O7q9OPE" target="_blank" rel="noopener"><div class="thumb" style="background-image:url('https://i.ytimg.com/vi/TAQ3O7q9OPE/hqdefault.jpg'),linear-gradient(135deg,#d9cfbd,#c9bca6);background-size:cover;background-position:center"><i aria-hidden="true">▶</i></div><h3>Manu Contrera · Buenos días</h3></a></div>
-    <ul class="tracklist" aria-label="Temas seleccionados"><li><span>Salsita for Luis</span><span><a href="https://open.spotify.com/track/14lWyuqgdS9F3FSaZlF1I4" target="_blank" rel="noopener">Spotify</a> &nbsp;·&nbsp; <a href="https://music.apple.com/es/album/salsita-for-luis-feat-federico-mazzanti-luis-salinas/1225576048?i=1225576577" target="_blank" rel="noopener">Apple Music</a></span></li><li><span>For John and Pat</span><span><a href="https://open.spotify.com/intl-es/album/7aLXc3FjElkvrch3sq9MMg" target="_blank" rel="noopener">Spotify</a> &nbsp;·&nbsp; <a href="https://music.apple.com/es/album/for-john-and-pat-feat-martin-laportilla-miguel-llamas/6804139034?i=6804139035" target="_blank" rel="noopener">Apple Music</a></span></li><li><span>Me enamoré</span><span><a href="https://open.spotify.com/track/0mEvUVkaXQ5gb956IjNMg2" target="_blank" rel="noopener">Spotify</a> &nbsp;·&nbsp; <a href="https://music.apple.com/es/album/me-enamor%C3%A9/1614890143?i=1614890148" target="_blank" rel="noopener">Apple Music</a></span></li><li><span>Young Coconut Water</span><span><a href="https://open.spotify.com/track/1E7ZvkD99alLfB208P4mRo" target="_blank" rel="noopener">Spotify</a> &nbsp;·&nbsp; <a href="https://music.apple.com/es/album/young-coconut-water-feat-annie-goodchild-dave-bianchi/1407149168?i=1407150046" target="_blank" rel="noopener">Apple Music</a></span></li><li><span>Tants de secrets</span><span><a href="https://open.spotify.com/track/4abadLse8UCGKeiHYuHrlv" target="_blank" rel="noopener">Spotify</a> &nbsp;·&nbsp; <a href="https://music.apple.com/es/album/tants-de-secrets/1766557252?i=1766557253" target="_blank" rel="noopener">Apple Music</a></span></li></ul>
   </div>
 </section>
 
@@ -496,6 +519,14 @@ html.js .sh.in::after{animation:lineGrow 1s .35s cubic-bezier(.22,.61,.36,1) for
 <script>
 (function(){
   document.querySelectorAll('.lang a').forEach(function(a){ a.addEventListener('click', function(){ try { localStorage.setItem('lang', a.dataset.lang); } catch(e) {} }); });
+  var tabs = document.querySelectorAll('.player-tabs button');
+  function sel(p){
+    tabs.forEach(function(t){ t.setAttribute('aria-selected', t.dataset.p === p ? 'true' : 'false'); });
+    document.querySelectorAll('.pl').forEach(function(f){ var on = f.dataset.p === p; if (on && f.dataset.src && !f.src) f.src = f.dataset.src; f.hidden = !on; });
+    try { localStorage.setItem('player', p); } catch(e) {}
+  }
+  tabs.forEach(function(t){ t.addEventListener('click', function(){ sel(t.dataset.p); }); });
+  try { if (localStorage.getItem('player') === 'apple') sel('apple'); } catch(e) {}
   var b = document.querySelector('.pk-copy'), p = document.getElementById('short-bio');
   if (b && p) b.addEventListener('click', function(){
     var done = function(){ var o = b.textContent; b.textContent = b.dataset.ok; setTimeout(function(){ b.textContent = o; }, 1800); };

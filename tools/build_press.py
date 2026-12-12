@@ -65,12 +65,12 @@ T = {
   short=("Martín Laportilla es un bajista argentino afincado en España desde 1999. Con más de 30 años sobre los escenarios y en el estudio y créditos en más de 40 discos, "
          "transita el jazz, el soul, el pop, la música brasileña y los ritmos latinos. Ha tocado y grabado con artistas como Saulo Fernandes, Paquito D'Rivera y Rita Payés, "
          "es artista oficial de D'Addario y en 2026 estrenó Portrait of Jaco, su proyecto propio dedicado a la música de Jaco Pastorius."),
-  h_cred='Colaboraciones', cred=[('Ha tocado con', ['Saulo Fernandes', 'Margareth Menezes', 'Paula Lima', 'Jair Oliveira', 'Gabriel Grossi', 'Aca Seca Trío', 'Andrés Beeuwsaert', 'Nella Rojas']),
+  h_cred='Colaboraciones', cred=[('Ha tocado con', ['Saulo Fernandes', 'Margareth Menezes', 'Paula Lima', 'Jair Oliveira', 'Gabriel Grossi', 'Aca Seca Trío', 'Andrés Beeuwsaert', 'Munir Hossn', 'Nella Rojas']),
                                ('Ha grabado con', ["Paquito D'Rivera", 'Bobby Shew', 'Luis Salinas', 'Perico Sambeat']),
                                ('En la escena española', ['Silvia Pérez Cruz', 'Rita Payés', 'Marco Mezquida', 'Juan Gómez «Chicuelo»', 'José Reinoso', 'Albert Bover', 'Ernesto Aurignac', 'Raynald Colom'])],
   h_proj='Proyectos', h_jaco='Portrait of Jaco',
   jaco='Proyecto propio de Martín, estrenado en 2026 y dedicado a la música de Jaco Pastorius. Con Lluc Casares, Antonio Mazzei, David Xirgu y Juan Berbín.',
-  h_watch='Vídeos', h_listen='Temas seleccionados', h_gear='Equipo', gear_note="Martín es artista oficial de D'Addario.",
+  h_music='Música', h_watch='Vídeos', h_listen='Más temas', h_gear='Equipo', gear_note="Martín es artista oficial de D'Addario.",
   h_photos='Fotos', photos_note='Descarga las fotos en alta resolución para prensa y promoción.', dl='Descargar', hires='Alta resolución', webres='Resolución web',
   h_contact='Contacto', contact_note='Contratación, prensa y colaboraciones.', web='Web',
   h_services='Servicios', services=[('Grabación remota de bajo', '/grabacion-de-bajo/'), ('Clases de bajo', '/clases-de-bajo/')],
@@ -88,12 +88,12 @@ T = {
   short=("Martín Laportilla is an Argentine bass player based in Spain since 1999. With more than 30 years on stage and in the studio and credits on over 40 albums, "
          "he moves between jazz, soul, pop, Brazilian music and Latin rhythms. He has performed and recorded with artists such as Saulo Fernandes, Paquito D'Rivera and Rita Payés, "
          "is an official D'Addario artist, and in 2026 launched Portrait of Jaco, his own project devoted to the music of Jaco Pastorius."),
-  h_cred='Collaborations', cred=[('Has played with', ['Saulo Fernandes', 'Margareth Menezes', 'Paula Lima', 'Jair Oliveira', 'Gabriel Grossi', 'Aca Seca Trío', 'Andrés Beeuwsaert', 'Nella Rojas']),
+  h_cred='Collaborations', cred=[('Has played with', ['Saulo Fernandes', 'Margareth Menezes', 'Paula Lima', 'Jair Oliveira', 'Gabriel Grossi', 'Aca Seca Trío', 'Andrés Beeuwsaert', 'Munir Hossn', 'Nella Rojas']),
                                ('Has recorded with', ["Paquito D'Rivera", 'Bobby Shew', 'Luis Salinas', 'Perico Sambeat']),
                                ('On the Spanish scene', ['Silvia Pérez Cruz', 'Rita Payés', 'Marco Mezquida', 'Juan Gómez “Chicuelo”', 'José Reinoso', 'Albert Bover', 'Ernesto Aurignac', 'Raynald Colom'])],
   h_proj='Projects', h_jaco='Portrait of Jaco',
   jaco="Martín's own project, launched in 2026 and devoted to the music of Jaco Pastorius. With Lluc Casares, Antonio Mazzei, David Xirgu and Juan Berbín.",
-  h_watch='Watch', h_listen='Selected tracks', h_gear='Gear', gear_note="Martín is an official D'Addario artist.",
+  h_music='Music', h_watch='Watch', h_listen='More tracks', h_gear='Gear', gear_note="Martín is an official D'Addario artist.",
   h_photos='Photos', photos_note='Download high-resolution photos for press and promotion.', dl='Download', hires='High resolution', webres='Web resolution',
   h_contact='Contact', contact_note='Bookings, press and collaborations.', web='Website',
   h_services='Services', services=[('Remote bass recording', '/en/bass-recording/'), ('Bass lessons', '/clases-de-bajo/')],
@@ -178,6 +178,8 @@ CSS_EXTRA = """
 .tracklist li{display:flex;justify-content:space-between;gap:1rem;padding-block:.9rem;border-bottom:1px solid var(--line)}
 .tracklist a{color:var(--muted);font:500 .68rem/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase}
 .tracklist a:hover{color:var(--accent)}
+.pk-players{display:grid;gap:.75rem;max-width:44rem}
+.pk-players+.tracklist{max-width:44rem;margin-top:1.5rem}
 .pk-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 1.5rem}
 .pk-photo img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;background:var(--raise)}
 .pk-photo.tall img{object-position:50% 25%}
@@ -220,13 +222,24 @@ def build_page(lang):
     videos = ''.join(
         '<a class="video" href="https://www.youtube.com/watch?v=%s" target="_blank" rel="noopener"><div class="thumb" style="background-image:%surl(\'https://i.ytimg.com/vi/%s/hqdefault.jpg\'),linear-gradient(135deg,#d9cfbd,#c9bca6);background-size:cover;background-position:center"><i aria-hidden="true">▶</i></div><h3>%s</h3></a>'
         % (yt_id(v['youtube']), ("url('https://i.ytimg.com/vi/%s/maxresdefault.jpg')," % yt_id(v['youtube'])) if i == 0 else '', yt_id(v['youtube']), E(v['titulo'])) for i, v in enumerate(vids))
-    tracks = ''
+    tracks, players = '', ''
     for m in TRACKS:
+        sp, ap = m.get('spotify', ''), m.get('apple', '')
+        sm = re.search(r'open\.spotify\.com/(?:intl-[a-z]+/)?(track|album|playlist)/([A-Za-z0-9]+)', sp)
+        ap_embed = re.sub(r'^https?://(embed\.)?music\.apple\.com/', 'https://embed.music.apple.com/', ap) if 'music.apple.com/' in ap else ''
+        if m.get('epk', '').lower() in ('si', 'sí', 'yes', 'x') and (sm or ap_embed):
+            if sm:
+                players += ('<iframe class="pl" data-p="spotify" title="%s – Spotify" src="https://open.spotify.com/embed/%s/%s?utm_source=generator" height="152" '
+                            'allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>\n') % (EA(m['titulo']), sm.group(1), sm.group(2))
+            if ap_embed:
+                players += ('<iframe class="pl" data-p="apple" title="%s – Apple Music" data-src="%s" height="175" allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write" '
+                            'sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" hidden></iframe>\n') % (EA(m['titulo']), EA(ap_embed))
+            continue
         links = []
-        if m.get('spotify'):
-            links.append('<a href="%s" target="_blank" rel="noopener">Spotify</a>' % EA(m['spotify']))
-        if m.get('apple'):
-            links.append('<a href="%s" target="_blank" rel="noopener">Apple Music</a>' % EA(m['apple']))
+        if sp:
+            links.append('<a href="%s" target="_blank" rel="noopener">Spotify</a>' % EA(sp))
+        if ap:
+            links.append('<a href="%s" target="_blank" rel="noopener">Apple Music</a>' % EA(ap))
         if links:
             tracks += '<li><span>%s</span><span>%s</span></li>' % (E(m['titulo']), ' &nbsp;·&nbsp; '.join(links))
     g = gear_cols(t)
@@ -278,6 +291,7 @@ def build_page(lang):
     <ul class="nav">
       <li><a href="{t['home']}">{E(t['home_label'])}</a></li>
       <li><a href="#bio">{E(t['h_bio'])}</a></li>
+      <li><a href="#musica">{E(t['h_music'])}</a></li>
       <li><a href="#fotos">{E(t['h_photos'])}</a></li>
       <li><a href="#contacto">{E(t['h_contact'])}</a></li>
     </ul>
@@ -333,11 +347,25 @@ def build_page(lang):
   </div>
 </section>
 
+<section id="musica">
+  <div class="wrap">
+    <div class="sh"><h2>{E(t['h_music'])}</h2></div>
+    <div class="player">
+      <div class="player-tabs" role="tablist">
+        <button type="button" role="tab" data-p="spotify" aria-selected="true">Spotify</button>
+        <button type="button" role="tab" data-p="apple" aria-selected="false">Apple Music</button>
+      </div>
+      <div class="pk-players">
+{players}      </div>
+      <ul class="tracklist" aria-label="{EA(t['h_listen'])}">{tracks}</ul>
+    </div>
+  </div>
+</section>
+
 <section id="videos">
   <div class="wrap">
     <div class="sh"><h2>{E(t['h_watch'])}</h2></div>
     <div class="videos">{videos}</div>
-    <ul class="tracklist" aria-label="{EA(t['h_listen'])}">{tracks}</ul>
   </div>
 </section>
 
@@ -380,6 +408,14 @@ def build_page(lang):
 <script>
 (function(){{
   document.querySelectorAll('.lang a').forEach(function(a){{ a.addEventListener('click', function(){{ try {{ localStorage.setItem('lang', a.dataset.lang); }} catch(e) {{}} }}); }});
+  var tabs = document.querySelectorAll('.player-tabs button');
+  function sel(p){{
+    tabs.forEach(function(t){{ t.setAttribute('aria-selected', t.dataset.p === p ? 'true' : 'false'); }});
+    document.querySelectorAll('.pl').forEach(function(f){{ var on = f.dataset.p === p; if (on && f.dataset.src && !f.src) f.src = f.dataset.src; f.hidden = !on; }});
+    try {{ localStorage.setItem('player', p); }} catch(e) {{}}
+  }}
+  tabs.forEach(function(t){{ t.addEventListener('click', function(){{ sel(t.dataset.p); }}); }});
+  try {{ if (localStorage.getItem('player') === 'apple') sel('apple'); }} catch(e) {{}}
   var b = document.querySelector('.pk-copy'), p = document.getElementById('short-bio');
   if (b && p) b.addEventListener('click', function(){{
     var done = function(){{ var o = b.textContent; b.textContent = b.dataset.ok; setTimeout(function(){{ b.textContent = o; }}, 1800); }};
@@ -439,6 +475,8 @@ def pdf_html(lang):
     jaco_t = T[lang]
     v0 = next((v for v in VIDEOS if yt_id(v.get('youtube'))), None)
     vid_html = ('<div class="sect vid"><h2>%s</h2><p><a href="https://youtu.be/%s">▶ %s</a><br><span>youtu.be/%s</span></p></div>' % ('Vídeo' if lang == 'es' else 'Video', yt_id(v0['youtube']), E(v0['titulo']), yt_id(v0['youtube']))) if v0 else ''
+    listen = ''.join('<li><span>%s</span><em>%s</em></li>' % (E(m['titulo']), ' · '.join('<a href="%s">%s</a>' % (EA(m[k]), n) for k, n in (('spotify', 'Spotify'), ('apple', 'Apple Music')) if m.get(k)))
+                     for m in TRACKS if m.get('epk', '').lower() in ('si', 'sí', 'yes', 'x'))
     page_url = SITE + ('/prensa/' if lang == 'es' else '/en/press/')
     qr = qr_uri(page_url)
     qr_label = 'Dossier completo, vídeos y fotos' if lang == 'es' else 'Full press kit, videos and photos'
@@ -472,6 +510,7 @@ ul{{list-style:none;margin:0;padding:0}}
 .proj i{{font-style:normal;color:#6f6758;font-size:6.6pt}}
 .gear li{{padding:.7mm 0;border-bottom:.2mm solid #d3c8b5;font-size:7.4pt;line-height:1.3}}
 .gear li span{{display:inline-block;min-width:19mm;font:500 6pt/1.4 'Work Sans';letter-spacing:.12em;text-transform:uppercase;color:#6f6758}}
+.listen li{{display:flex;justify-content:space-between;gap:3mm;font-size:7pt;padding:.5mm 0}}.listen li span{{font:400 8.4pt/1.3 'Fraunces',serif}}.listen{{margin-top:4mm}}.listen em{{font-style:normal}}.listen a{{color:#5f6b3a;text-decoration:none}}
 .vid p{{margin:0;font:500 8pt/1.45 'Work Sans'}}.vid a{{color:#2a2620;text-decoration:none;font-family:'Fraunces',serif;font-size:9pt}}.vid span{{color:#6f6758;font-size:7pt}}
 .jaco{{margin-top:3mm;padding:3mm 3.5mm;background:#e3dacb;border-radius:1.5mm;font-size:7.8pt;line-height:1.45}}
 .jaco b{{display:block;font:500 10pt/1.2 'Fraunces',serif;margin-bottom:.8mm}}
@@ -490,6 +529,7 @@ ul{{list-style:none;margin:0;padding:0}}
    <div class="sect"><h2>{E(t['h_short'])}</h2><p class="lead">{E(t['short'])}</p></div>
    <div class="sect cred"><h2>{E(t['h_cred'])}</h2>{cred}</div>
    <div class="jaco"><b>{E(t['h_jaco'])}</b>{E(t['jaco'])}</div>
+   <div class="sect listen"><h2>{E(t['h_music'])}</h2><ul>{listen}</ul></div>
   </div>
   <div>
    <div class="sect"><h2>{E(t['h_proj'])}</h2><ul class="proj">{proj}</ul></div>
