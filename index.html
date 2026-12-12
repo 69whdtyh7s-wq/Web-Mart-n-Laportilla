@@ -52,8 +52,12 @@ a:focus-visible,button:focus-visible{outline:1px solid var(--accent);outline-off
 /* menú */
 .bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .bar .wrap{display:flex;justify-content:space-between;align-items:center;gap:.75rem 1.5rem;flex-wrap:wrap;padding-block:1rem}
-.logo{display:inline-flex;align-items:baseline;font:400 1.6rem/1 var(--serif);letter-spacing:.02em;color:var(--fg);transition:color .2s}
-.logo span{font-style:italic;color:var(--accent);margin-left:.02em}
+.logo{display:inline-grid;align-items:baseline;font:400 1.6rem/1 var(--serif);letter-spacing:.02em;color:var(--fg);transition:color .2s;overflow:hidden;padding-block:.15em}
+.logo > span{grid-area:1/1;white-space:nowrap;transition:opacity .6s cubic-bezier(.22,.61,.36,1),transform .7s cubic-bezier(.22,.61,.36,1),letter-spacing .9s cubic-bezier(.22,.61,.36,1)}
+.logo em{font-style:italic;color:var(--accent);margin-left:.02em}
+.logo-name{font-size:1.4rem;opacity:0;transform:translateY(105%);letter-spacing:.14em}
+.bar.scrolled .logo-mono{opacity:0;transform:translateY(-105%)}
+.bar.scrolled .logo-name{opacity:1;transform:none;letter-spacing:.02em}
 .logo:hover{color:var(--accent)}
 .bar ul{display:flex;gap:.5rem 1.4rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
 .bar ul a{font:500 .7rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);transition:color .2s}
@@ -253,7 +257,7 @@ h3{margin:0;font:400 1.4rem/1.2 var(--serif)}
 .copy{justify-self:start;background:none;border:0;border-bottom:1px solid var(--muted);color:var(--muted);font:500 .68rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;padding:0 0 .35rem;cursor:pointer}
 .copy:hover{color:var(--fg);border-color:var(--fg)}
 footer{padding-block:2.5rem;border-top:1px solid var(--line)}
-footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:center}
+footer .wrap{display:flex;justify-content:center;text-align:center;gap:1rem;flex-wrap:wrap;align-items:center}
 
 @media (max-width:720px){
   .bio,.release,.gear,.contacts{grid-template-columns:1fr}
@@ -292,7 +296,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
 </script>
 <header class="bar">
   <div class="wrap">
-    <a class="logo" href="#" aria-label="Martín Laportilla, inicio">M<span>L</span></a>
+    <a class="logo" href="#" aria-label="Martín Laportilla, inicio"><span class="logo-mono" aria-hidden="true">M<em>L</em></span><span class="logo-name" aria-hidden="true">Martín <em>Laportilla</em></span></a>
     <ul>
       <li><a href="#bio">Bio</a></li>
       <li><a href="#directos" data-i18n="nav_live">Conciertos</a></li>
@@ -549,6 +553,17 @@ window.IG = {
   // Textos editables en editar/textos-portada-servicios.txt
   function parseTxt(t){ var out = {}, k = null; t.replace(/^﻿/, '').split(/\r?\n/).forEach(function(line){ if (/^\s*#/.test(line)) return; var m = line.match(/^\s*\[([^\]]+)\]\s*$/); if (m) { k = m[1].trim(); out[k] = out[k] || {}; return; } m = line.match(/^\s*(es|en|ca|pt)\s*:\s?(.*)$/i); if (k && m && m[2].trim()) out[k][m[1].toLowerCase()] = m[2].trim(); }); return out; }
   if (location.protocol.indexOf('http') === 0) fetch('editar/textos-portada-servicios.txt', {cache: 'no-store'}).then(function(r){ return r.ok ? r.text() : Promise.reject(); }).then(function(t){ var x = parseTxt(t); Object.keys(x).forEach(function(k){ Object.keys(x[k]).forEach(function(l){ if (DICT[l]) DICT[l][k] = x[k][l]; }); }); apply(); }).catch(function(){});
+  (function(){
+    var bar = document.querySelector('.bar'), h1 = document.querySelector('.hero h1'), tick = false;
+    if (!bar || !h1) return;
+    function check(){
+      tick = false;
+      bar.classList.toggle('scrolled', h1.getBoundingClientRect().bottom < bar.offsetHeight + 8);
+    }
+    window.addEventListener('scroll', function(){ if (!tick) { tick = true; requestAnimationFrame(check); } }, {passive: true});
+    window.addEventListener('resize', check);
+    check();
+  })();
   var y = document.getElementById('year'); if (y) y.textContent = new Date().getFullYear();
 })();
 </script>
