@@ -65,6 +65,10 @@ j.update({'url': 'https://martinlaportilla.com/en/', 'jobTitle': 'Bass player', 
           'knowsAbout': ['Electric bass', 'Jazz', 'Brazilian music', 'Pop', 'Soul'], 'inLanguage': 'en'})
 out = out.replace(ld.group(1), json.dumps(j, ensure_ascii=False))
 
+# ---------- la página inglesa no redirige a sí misma (evita bucle de recarga)
+out = re.sub(r"<script>try \{ if \(location\.pathname === '/'.*?</script>\n", '', out, count=1, flags=re.S)
+assert "location.replace('/en/')" not in out
+
 # ---------- rutas absolutas (la página vive en /en/)
 out = re.sub(r'(\b(?:src|href)=")(?![a-z]+:|/|#|mailto:|tel:)([^"]+")', r'\1/\2', out)
 out = re.sub(r"(?<![/\w.-])editar/", "/editar/", out)
