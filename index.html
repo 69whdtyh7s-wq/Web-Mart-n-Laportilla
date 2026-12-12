@@ -132,8 +132,9 @@ h3{margin:0;font:400 1.4rem/1.2 var(--serif)}
 .shows{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .shows li{display:grid;grid-template-columns:5.5rem minmax(0,1.3fr) minmax(0,1.3fr) minmax(0,.7fr) 7rem;gap:1.25rem;align-items:center;padding-block:1.4rem;border-bottom:1px solid var(--line)}
 .shows h3{font-weight:600}
-.shows .crew-list{display:none;list-style:none;margin:.35rem 0 0;padding:0;color:var(--muted);font-size:.85rem;line-height:1.45}.shows .crew-list li{display:block;position:relative;padding:0 0 0 .9em;border:0}.shows .crew-list li::before{content:"–";position:absolute;left:0;opacity:.6}
-.shows .crew{margin:.25rem 0 0;color:var(--muted);font-size:.85rem;line-height:1.4}.shows .crew span{font-style:italic}
+.shows .crew-list{display:block;list-style:none;margin:.4rem 0 0;padding:0;color:var(--muted);font-size:.85rem;line-height:1.5}
+.shows .crew-list li{display:block;position:relative;padding:0 0 0 .9em;border:0}
+.shows .crew-list li::before{content:"·";position:absolute;left:.1em;font-weight:700;opacity:.8}
 .shows .venue,.shows .city{color:var(--muted);font-size:.95rem;min-width:0}
 .shows li > .btn,.shows li > .nob{justify-self:end}
 .shows li > :last-child:not(.btn){grid-column:span 1}
@@ -142,7 +143,7 @@ h3{margin:0;font:400 1.4rem/1.2 var(--serif)}
 .date span{margin-top:.35rem}
 .shows .where{min-width:0}
 .shows li.yr{display:block;padding-block:2rem .7rem}.shows li.yr:first-child{padding-top:0}.shows:has(> .yr:first-child){border-top:0}.shows li.yr span{font:600 clamp(1.9rem,4.5vw,2.3rem)/1 var(--serif);color:var(--accent);letter-spacing:-.01em}
-@media (min-width:721px){.shows{display:grid;grid-template-columns:4.5rem minmax(0,1.4fr) minmax(0,1fr) minmax(0,.8fr);column-gap:clamp(1.5rem,4vw,3rem);width:100%}.shows li{grid-column:1 / -1;grid-template-columns:subgrid;column-gap:clamp(1.5rem,4vw,3rem);row-gap:0}.shows li.yr{display:block}.shows.has-btn{grid-template-columns:4.5rem minmax(0,1.4fr) minmax(0,1fr) minmax(0,.8fr) auto}.shows .venue{text-align:left}.shows .city{grid-column:auto;text-align:right}.shows li > .btn{grid-column:auto}.shows li > .nob{display:none}}
+@media (min-width:721px){.shows{display:grid;grid-template-columns:4.5rem minmax(0,1.4fr) minmax(0,1fr) minmax(0,.8fr);column-gap:clamp(1.5rem,4vw,3rem);width:100%}.shows li{grid-column:1 / -1;grid-template-columns:subgrid;column-gap:clamp(1.5rem,4vw,3rem);row-gap:0}.shows li.yr{display:block}.shows.has-btn{grid-template-columns:4.5rem minmax(0,1.4fr) minmax(0,1fr) minmax(0,.8fr) auto}.shows .venue{text-align:left}.shows .city{grid-column:auto;text-align:right}.shows li{align-items:start}.shows .venue,.shows .city{padding-top:.3rem}.shows .date{padding-top:.05rem}.shows li > .btn{grid-column:auto}.shows li > .nob{display:none}}
 
 .note{margin-top:1rem;color:var(--muted);font-size:.85rem}
 
@@ -275,8 +276,6 @@ footer .wrap{display:flex;justify-content:center;text-align:center;gap:1rem;flex
   .shows h3{font-size:1.05rem}
   .shows .venue{grid-column:3;grid-row:1;font-size:.85rem;text-align:right;max-width:10.5rem;line-height:1.3;align-self:start}
   .shows .city{grid-column:3;grid-row:2;font-size:.85rem;text-align:right;max-width:10.5rem;line-height:1.3;align-self:start}
-  .shows .crew{display:none}
-  .shows .crew-list{display:block}
   .shows li > .btn{grid-column:2 / span 2;grid-row:3;justify-self:start;margin-top:.35rem;padding:.55rem .8rem}
   .shows li > .nob{display:none}
 }
@@ -639,8 +638,8 @@ window.IG = {
       var artista = c.con || c.lugar;
       var ig = window.IG && window.IG[artista];
       var sala = c.con ? c.lugar : '';
-      var names = c.musicos ? c.musicos.split(/\s*[;\/]\s*/).filter(Boolean) : [];
-      var crew = names.length ? '<p class="crew"><span>' + t('with') + '</span> ' + esc(names.join(', ')) + '</p><ul class="crew-list" aria-label="' + esc(t('with')) + '">' + names.map(function(n){ return '<li>' + esc(n) + '</li>'; }).join('') + '</ul>' : '';
+      var names = c.musicos ? c.musicos.split(/\s*;\s*/).filter(Boolean) : [];
+      var crew = names.length ? '<ul class="crew-list" aria-label="' + esc(t('with')) + '">' + names.map(function(n){ return '<li>' + esc(n) + '</li>'; }).join('') + '</ul>' : '';
       var boton = c.entradas ? '<a class="btn small" href="' + esc(c.entradas) + '" target="_blank" rel="noopener">' + t('tickets') + '</a>' : '';
       return yRow + '<li><div class="date"><b>' + p[2] + '</b><span class="label">' + t('months')[+p[1] - 1] + '</span></div>' +
         '<div class="where"><h3>' + (ig ? '<a class="artist" href="' + esc(ig) + '" target="_blank" rel="noopener">' + esc(artista) + '</a>' : esc(artista)) + '</h3>' + crew + '</div><div class="venue">' + esc(sala) + '</div><div class="city">' + esc(c.ciudad) + '</div>' + (boton || '<span class="nob"></span>') + '</li>';
@@ -679,7 +678,15 @@ window.IG = {
     var rows = parseCSV(t).filter(function(r){ return r.some(function(c){ return c.trim(); }); });
     var head = rows.shift().map(function(h){ return h.trim().toLowerCase(); });
     var col = function(r, name){ var i = head.indexOf(name); return i < 0 ? '' : (r[i] || '').trim(); };
-    return rows.map(function(r){ return { fecha: fecha(col(r,'fecha')), lugar: col(r,'sala'), ciudad: col(r,'ciudad'), con: col(r,'con'), entradas: col(r,'entradas'), musicos: col(r,'musicos') }; })
+    return rows.map(function(r){
+      var im = head.indexOf('musicos'), ie = head.indexOf('entradas'), url = '', names = [];
+      if (ie >= 0 && ie < im) url = (r[ie] || '').trim();
+      // los músicos pueden ir separados por comas (ocupan varias celdas) o por «;»; la última celda es el enlace si empieza por http
+      var tail = im < 0 ? [] : r.slice(im).map(function(x){ return (x || '').trim(); });
+      if (ie > im && tail.length && /^https?:\/\//i.test(tail[tail.length - 1])) url = tail.pop();
+      tail.forEach(function(x){ x.split(/\s*[;,]\s*/).forEach(function(n){ if (n) names.push(n); }); });
+      return { fecha: fecha(col(r,'fecha')), lugar: col(r,'sala'), ciudad: col(r,'ciudad'), con: col(r,'con'), entradas: url, musicos: names.join('; ') };
+    })
       .filter(function(c){ return c.fecha; });
   }
   if (location.protocol.indexOf('http') === 0) {
