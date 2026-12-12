@@ -451,6 +451,9 @@ html.js .sh.in::after{animation:lineGrow 1s .35s cubic-bezier(.22,.61,.36,1) for
         <iframe class="pl" data-p="spotify" title="Tants de secrets – Spotify" src="https://open.spotify.com/embed/track/4abadLse8UCGKeiHYuHrlv?utm_source=generator" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
         <iframe class="pl" data-p="apple" title="Tants de secrets – Apple Music" data-src="https://embed.music.apple.com/es/album/tants-de-secrets/1766557252?i=1766557253" height="175" frameborder="0" allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" hidden></iframe>
       </div>
+      <div class="track">
+        <iframe class="pl" data-p="spotify" title="For John and Pat – Spotify" src="https://open.spotify.com/embed/album/7aLXc3FjElkvrch3sq9MMg?utm_source=generator" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+      </div>
       </div>
     </div>
     <h3 class="sub sub-v"><span data-i18n="mus_videos">Vídeos</span></h3>
@@ -894,7 +897,7 @@ window.IG = {
       .then(function(t){ var d = parse(t); if (d.length) cb(d); }).catch(function(){});
   }
   function ytId(u){ var m = String(u).match(/(?:v=|youtu\.be\/|shorts\/|embed\/)([A-Za-z0-9_-]{6,})/); return m ? m[1] : ''; }
-  function spId(u){ var m = String(u).match(/track\/([A-Za-z0-9]+)/); return m ? m[1] : ''; }
+  function spId(u){ var m = String(u).match(/(track|album)\/([A-Za-z0-9]+)/); return m ? m[1] + '/' + m[2] : ''; }
   function apEmbed(u){ u = String(u).trim(); return u ? u.replace(/^https?:\/\/(embed\.)?music\.apple\.com\//, 'https://embed.music.apple.com/') : ''; }
 
   // Vídeos
@@ -919,7 +922,7 @@ window.IG = {
     if (now === items.map(function(m){ return m.sp + '|' + m.ap; }).join('\n')) return;
     box.innerHTML = items.map(function(m){
       var h = '<div class="track">';
-      if (m.sp) h += '<iframe class="pl" data-p="spotify" title="' + esc(m.t) + ' – Spotify" src="https://open.spotify.com/embed/track/' + m.sp + '?utm_source=generator" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>';
+      if (m.sp) h += '<iframe class="pl" data-p="spotify" title="' + esc(m.t) + ' – Spotify" src="https://open.spotify.com/embed/' + m.sp + '?utm_source=generator" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>';
       if (m.ap) h += '<iframe class="pl" data-p="apple" title="' + esc(m.t) + ' – Apple Music" data-src="' + esc(m.ap) + '" height="175" frameborder="0" allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" hidden></iframe>';
       return h + '</div>';
     }).join('');
