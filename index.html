@@ -128,6 +128,7 @@ h3{margin:0;font:400 1.4rem/1.2 var(--serif)}
 .shows{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .shows li{display:grid;grid-template-columns:5.5rem minmax(0,1.3fr) minmax(0,1.3fr) minmax(0,.7fr) 7rem;gap:1.25rem;align-items:center;padding-block:1.4rem;border-bottom:1px solid var(--line)}
 .shows h3{font-weight:600}
+.shows .crew{margin:.25rem 0 0;color:var(--muted);font-size:.85rem;line-height:1.4}.shows .crew span{font-style:italic}
 .shows .venue,.shows .city{color:var(--muted);font-size:.95rem;min-width:0}
 .shows li > .btn,.shows li > .nob{justify-self:end}
 .shows li > :last-child:not(.btn){grid-column:span 1}
@@ -568,9 +569,10 @@ window.IG = {
       var artista = c.con || c.lugar;
       var ig = window.IG && window.IG[artista];
       var sala = c.con ? c.lugar : '';
+      var crew = c.musicos ? '<p class="crew"><span>' + t('with') + '</span> ' + esc(c.musicos.split(/\s*[;\/]\s*/).filter(Boolean).join(', ')) + '</p>' : '';
       var boton = c.entradas ? '<a class="btn small" href="' + esc(c.entradas) + '" target="_blank" rel="noopener">' + t('tickets') + '</a>' : '';
       return yRow + '<li><div class="date"><b>' + p[2] + '</b><span class="label">' + t('months')[+p[1] - 1] + '</span></div>' +
-        '<div class="where"><h3>' + (ig ? '<a class="artist" href="' + esc(ig) + '" target="_blank" rel="noopener">' + esc(artista) + '</a>' : esc(artista)) + '</h3></div><div class="venue">' + esc(sala) + '</div><div class="city">' + esc(c.ciudad) + '</div>' + (boton || '<span class="nob"></span>') + '</li>';
+        '<div class="where"><h3>' + (ig ? '<a class="artist" href="' + esc(ig) + '" target="_blank" rel="noopener">' + esc(artista) + '</a>' : esc(artista)) + '</h3>' + crew + '</div><div class="venue">' + esc(sala) + '</div><div class="city">' + esc(c.ciudad) + '</div>' + (boton || '<span class="nob"></span>') + '</li>';
     }).join('');
     empty.hidden = proximos.length > 0;
     list.classList.toggle('has-btn', proximos.some(function(c){ return !!c.entradas; }));
@@ -606,7 +608,7 @@ window.IG = {
     var rows = parseCSV(t).filter(function(r){ return r.some(function(c){ return c.trim(); }); });
     var head = rows.shift().map(function(h){ return h.trim().toLowerCase(); });
     var col = function(r, name){ var i = head.indexOf(name); return i < 0 ? '' : (r[i] || '').trim(); };
-    return rows.map(function(r){ return { fecha: fecha(col(r,'fecha')), lugar: col(r,'sala'), ciudad: col(r,'ciudad'), con: col(r,'con'), entradas: col(r,'entradas') }; })
+    return rows.map(function(r){ return { fecha: fecha(col(r,'fecha')), lugar: col(r,'sala'), ciudad: col(r,'ciudad'), con: col(r,'con'), entradas: col(r,'entradas'), musicos: col(r,'musicos') }; })
       .filter(function(c){ return c.fecha; });
   }
   if (location.protocol.indexOf('http') === 0) {
