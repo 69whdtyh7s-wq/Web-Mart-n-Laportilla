@@ -155,8 +155,12 @@ CSS_EXTRA = """
 .pk-hero{padding-block:0 clamp(2.5rem,6vw,4rem);overflow-x:clip;border-top:0}
 .pk-cover{display:block;width:100vw;max-width:none;margin:0 calc(50% - 50vw) 2rem;height:min(58vh,34rem);object-fit:cover;object-position:50% 30%}
 @media (min-width:860px){
-  .pk-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:3rem;align-items:center}
-  .pk-cover{order:2;width:100%;max-width:100%;height:auto;aspect-ratio:1;margin:0;object-position:55% 50%;border-radius:.6rem}
+  .pk-top{position:relative;display:flex;align-items:center;justify-content:flex-end;width:100vw;margin:0 calc(50% - 50vw);height:clamp(32rem,calc(100svh - 4rem),62rem)}
+  .pk-cover{position:absolute;inset:0;width:100%;height:100%;margin:0;object-position:50% 45%}
+  .pk-top::after{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(236,229,216,.85),rgba(236,229,216,.6) 28%,rgba(236,229,216,0) 46%)}
+  .pk-top>div{position:relative;z-index:1;width:min(35vw,26rem);margin-right:max(2rem,calc(50vw - 36rem));margin-bottom:8vh}
+  .pk-top .label,.pk-top .pk-sub{color:var(--fg)}
+  .pk-top h1{font-size:clamp(3.4rem,6.4vw,5.5rem)}
 }
 .pk-hero h1{margin:.9rem 0 .7rem;font:italic 500 clamp(3rem,8vw,5.5rem)/.95 var(--serif);letter-spacing:-.015em}
 .pk-hero h1 em{display:block;color:var(--accent)}
@@ -196,7 +200,6 @@ CSS_EXTRA = """
 .pk-contact a:hover{color:var(--accent)}
 #contacto{padding-block:clamp(4.5rem,10vw,7rem)}#contacto .sh{justify-content:flex-start;text-align:left}
 .pk-foot{padding-block:2.5rem;border-top:1px solid var(--line);text-align:center}
-@media (min-width:860px){.pk-hero{padding-top:3rem}}
 @media (max-width:720px){
   .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
   .cred,.pk-photos,.pk-contact{grid-template-columns:1fr}
