@@ -23,7 +23,8 @@ Toca un archivo, pulsa el lápiz, cambia lo que necesites y guarda con **Commit 
 - Si un texto lleva una coma dentro, escríbelo entre comillas dobles: `"Argentina 2007, 2009 y 2018"`.
 - El orden de las líneas es el orden en la web (salvo los conciertos, que se ordenan por fecha).
 - Fechas de conciertos: día/mes/año, por ejemplo `15/01/2027`.
-- Músicos de un concierto: última columna `musicos`, separados por punto y coma (no hace falta comillas), por ejemplo `Lluc Casares; Antonio Mazzei; David Xirgu`. Si la dejas vacía, no se muestra nada. Si un concierto no tiene la columna `entradas`, deja la coma vacía antes: `26/12/2026,Portrait of Jaco,Sunset Jazz Club,Girona,,Lluc Casares; Antonio Mazzei`.
+- Músicos de un concierto: columna `musicos`, separados por punto y coma (no hace falta comillas), por ejemplo `Lluc Casares; Antonio Mazzei; David Xirgu`. Si la dejas vacía, no se muestra nada.
+- Enlace de entradas: es la última columna (`entradas`); si no hay, déjala vacía. Ejemplo: `26/12/2026,Portrait of Jaco,Sunset Jazz Club,Girona,Lluc Casares; Antonio Mazzei,https://...`
 
 **En los archivos de textos (.txt):** cada texto tiene su nombre entre corchetes, por ejemplo `[c_book]`, y debajo una línea por idioma: `es: Reservar clase`. Cambia solo lo que va después de `es:`, `en:`, `ca:` o `pt:`.
 
