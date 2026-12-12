@@ -30,6 +30,8 @@ Toca un archivo, pulsa el lápiz, cambia lo que necesites y guarda con **Commit 
 
 **Versión en inglés:** la web tiene una página propia en inglés (`/en/`). Los textos de las tablas y de `bio.txt` se actualizan solos también ahí. Para que Google vea al instante los cambios de bio, proyectos o equipo en inglés, pídele a Claude que regenere la página (`python3 tools/build_en.py`). En `galeria.csv`, la columna `descripcion_en` es el texto en inglés de cada foto.
 
+**Dossier de prensa:** está en `/prensa/` (español) y `/en/press/` (inglés), con un PDF de una página para cada idioma. Se alimenta de `proyectos.csv`, `equipo.csv`, `videos.csv`, `musica.csv` y `bio.txt`. Cuando cambies algo de eso, pídele a Claude que regenere el dossier (`python3 tools/build_press.py`).
+
 **Las fotos** se suben a la carpeta `img/galeria` (Add file → Upload files) antes de añadirlas a galeria.csv.
 
 **Si algo sale mal:** abre el archivo, toca *History* y vuelve a copiar la versión anterior.

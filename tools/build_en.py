@@ -71,6 +71,7 @@ out = re.sub(r"(?<![/\w.-])editar/", "/editar/", out)
 out = re.sub(r"(?<![/\w.-])img/galeria/", "/img/galeria/", out)
 out = out.replace('"/clases-de-bajo/"', '"/clases-de-bajo/"')
 out = out.replace('href="/grabacion-de-bajo/"', 'href="/en/bass-recording/"')
+out = out.replace('href="/prensa/"', 'href="/en/press/"')
 
 # ---------- idioma fijo en inglés; los otros idiomas llevan a la web principal
 out = out.replace('window.i18n = { lang: pick(),', "window.i18n = { lang: 'en',", 1)
