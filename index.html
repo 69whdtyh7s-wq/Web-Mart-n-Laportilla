@@ -333,6 +333,20 @@ html.js .sh.in::after{animation:lineGrow 1s .35s cubic-bezier(.22,.61,.36,1) for
 #musica .sub{display:flex;align-items:center;gap:1rem;font:400 clamp(1.35rem,3vw,1.7rem)/1.1 var(--serif);margin:0 0 1.1rem}#musica .sub::after{content:"";flex:1;height:1px;background:var(--line)}#musica .sub-v{margin-top:clamp(2.5rem,6vw,3.75rem)}
 @media (min-width:721px){.projects li{padding-block:1rem}.projects h3{font-size:1.5rem}.projects p{margin-top:.15rem}.projects .label{max-width:34rem}.shows li{padding-block:.85rem}.shows .date b{font-size:1.85rem}.shows li.yr{padding-block:.4rem .6rem}}
 #contacto{padding-block:clamp(3rem,6vw,4.5rem)}#contacto .sh{justify-content:center;text-align:center}#contacto .avail{margin:-.4rem auto 2.4rem;max-width:34rem;text-align:center;color:var(--muted);font-size:.98rem;line-height:1.6}#contacto .contacts{width:max-content;max-width:100%;margin-inline:auto}#contacto .contacts > div{justify-items:center;text-align:center}#contacto .copy{justify-self:center}#contacto .icons{justify-content:center}@media (min-width:721px){#contacto .contacts > div:first-child{container-type:normal}#contacto .contacts .mail{font-size:1.45rem}}
+/* portada: el texto no tapa el bajo */
+@media (min-width:721px){
+  .hero{align-items:flex-start}
+  .hero::after{background:linear-gradient(90deg,rgba(24,20,15,.6) 0%,rgba(24,20,15,0) 40%)}
+  .hero .hero-text{max-width:none;margin:0;padding:clamp(1.25rem,6vh,4rem) 3vw 0}
+  .hero h1{font-size:clamp(2.8rem,min(7.6vw,13vh),6.5rem)}
+  .hero p.tag{margin-bottom:1.4rem}
+}
+@media (max-width:720px){
+  .hero{display:block;aspect-ratio:auto;max-height:none;min-height:0}
+  .hero > img{position:static;display:block;height:auto;aspect-ratio:1;object-position:56% 50%}
+  .hero::after{display:none}
+  .hero .hero-text{padding-block:1.5rem 2rem}
+}
 </style>
 </head>
 <body>
