@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Martín Laportilla</title>
+<title>Martín Laportilla · Bajista profesional</title>
 <meta name="description" content="Martín Laportilla, bajista argentino en España. Jazz, soul, pop, música brasileña y ritmos latinos. Directos, estudio y contratación.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
@@ -13,11 +13,15 @@
 <link rel="shortcut icon" href="favicon.ico">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="canonical" href="https://martinlaportilla.com/">
+<link rel="alternate" hreflang="es" href="https://martinlaportilla.com/">
+<link rel="alternate" hreflang="en" href="https://martinlaportilla.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://martinlaportilla.com/">
+<script>try { if (localStorage.getItem('lang') === 'en') location.replace('/en/'); } catch(e) {}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Martín Laportilla", "url": "https://martinlaportilla.com/", "image": "https://martinlaportilla.com/img/og.jpg", "jobTitle": "Bajista", "description": "Bajista argentino afincado en España. Jazz, soul, pop, música brasileña y ritmos latinos.", "nationality": "Argentina", "homeLocation": {"@type": "Place", "name": "España"}, "knowsAbout": ["Bajo eléctrico", "Jazz", "Música brasileña", "Pop", "Soul"], "sameAs": ["https://www.instagram.com/martinlaportilla/", "https://www.youtube.com/@martinchococo"]}</script>
 <meta name="theme-color" content="#2a2620">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Martín Laportilla">
-<meta property="og:title" content="Martín Laportilla · Bajista">
+<meta property="og:title" content="Martín Laportilla · Bajista profesional">
 <meta property="og:description" content="Bajista argentino en España. Jazz, soul, pop, música brasileña y ritmos latinos.">
 <meta property="og:url" content="https://martinlaportilla.com/">
 <meta property="og:image" content="https://martinlaportilla.com/img/og.jpg">
@@ -26,7 +30,7 @@
 <meta property="og:image:alt" content="Martín Laportilla grabando el bajo en estudio">
 <meta property="og:locale" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Martín Laportilla · Bajista">
+<meta name="twitter:title" content="Martín Laportilla · Bajista profesional">
 <meta name="twitter:description" content="Bajista argentino en España. Jazz, soul, pop, música brasileña y ritmos latinos.">
 <meta name="twitter:image" content="https://martinlaportilla.com/img/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -619,6 +623,9 @@ window.IG = {
     });
   })();
   var y = document.getElementById('year'); if (y) y.textContent = new Date().getFullYear();
+  // El inglés es una página propia (/en/), con su propio título y texto para buscadores
+  var en = document.querySelector('.lang button[data-lang="en"]');
+  if (en) en.addEventListener('click', function(e){ e.stopImmediatePropagation(); try { localStorage.setItem('lang', 'en'); } catch(x) {} location.href = '/en/'; }, true);
 })();
 </script>
 <script>

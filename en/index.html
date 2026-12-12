@@ -1,0 +1,972 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Martín Laportilla · Professional bass player</title>
+<meta name="description" content="Martín Laportilla, Argentine professional bass player based in Spain. Jazz, soul, pop, Brazilian music and Latin rhythms. Live shows, studio sessions and remote bass recording.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png">
+<link rel="icon" href="/favicon-192.png" sizes="192x192" type="image/png">
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://martinlaportilla.com/en/">
+<link rel="alternate" hreflang="es" href="https://martinlaportilla.com/">
+<link rel="alternate" hreflang="en" href="https://martinlaportilla.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://martinlaportilla.com/">
+<link rel="alternate" hreflang="es" href="https://martinlaportilla.com/">
+<link rel="alternate" hreflang="en" href="https://martinlaportilla.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://martinlaportilla.com/">
+<script>try { if (localStorage.getItem('lang') === 'en') location.replace('/en/'); } catch(e) {}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Martín Laportilla", "url": "https://martinlaportilla.com/en/", "image": "https://martinlaportilla.com/img/og.jpg", "jobTitle": "Bass player", "description": "Argentine bass player based in Spain. Jazz, soul, pop, Brazilian music and Latin rhythms.", "nationality": "Argentina", "homeLocation": {"@type": "Place", "name": "Spain"}, "knowsAbout": ["Electric bass", "Jazz", "Brazilian music", "Pop", "Soul"], "sameAs": ["https://www.instagram.com/martinlaportilla/", "https://www.youtube.com/@martinchococo"], "inLanguage": "en"}</script>
+<meta name="theme-color" content="#2a2620">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Martín Laportilla">
+<meta property="og:title" content="Martín Laportilla · Professional bass player">
+<meta property="og:description" content="Argentine bass player based in Spain. Jazz, soul, pop, Brazilian music and Latin rhythms.">
+<meta property="og:url" content="https://martinlaportilla.com/en/">
+<meta property="og:image" content="https://martinlaportilla.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Martín Laportilla recording bass in the studio">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Martín Laportilla · Professional bass player">
+<meta name="twitter:description" content="Argentine bass player based in Spain. Jazz, soul, pop, Brazilian music and Latin rhythms.">
+<meta name="twitter:image" content="https://martinlaportilla.com/img/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Work+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: web de artista de una sola página (Bio / Directos / Música / Vídeos / Equipo / Contacto). Estilo "Cálido": arena, madera y verde oliva, una sola versión clara a propósito. */
+:root{
+  --bg:#ece5d8; --raise:#e3dacb; --fg:#2a2620; --muted:#6f6758; --line:#d3c8b5; --accent:#5f6b3a;
+  --serif:"Fraunces", "Iowan Old Style", Georgia, serif;
+  --sans:"Work Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (max-width:720px){html{font-size:105%;-webkit-text-size-adjust:100%}}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 1.0625rem/1.75 var(--sans);-webkit-font-smoothing:antialiased}
+.wrap{max-width:64rem;margin:0 auto;padding-inline:clamp(1.25rem,5vw,3rem)}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:1px solid var(--accent);outline-offset:4px}
+.label{font:500 .72rem/1.2 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+
+/* menú */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;justify-content:space-between;align-items:center;gap:.75rem 1.5rem;flex-wrap:wrap;padding-block:1rem}
+.logo{display:inline-grid;align-items:baseline;font:400 1.6rem/1 var(--serif);letter-spacing:.02em;color:var(--fg);transition:color .2s;overflow:hidden;flex:none;padding:.35em .3em;margin:-.35em -.3em}
+.logo > span{grid-area:1/1;white-space:nowrap;transition:opacity .6s cubic-bezier(.22,.61,.36,1),transform .7s cubic-bezier(.22,.61,.36,1)}
+.logo em{font-style:italic;color:var(--accent);margin-left:.02em}
+.logo-name{font-size:1.4rem;opacity:0;transform:translateY(105%)}
+.bar.scrolled .logo-mono{opacity:0;transform:translateY(-105%)}
+.bar.scrolled .logo-name{opacity:1;transform:none}
+.logo:hover{color:var(--accent)}
+.bar ul{display:flex;gap:.5rem 1.4rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.bar ul a{font:500 .7rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);transition:color .2s}
+.bar ul a:hover{color:var(--fg)}
+@media (max-width:720px){
+  .bar .logo{order:1}
+  .bar .lang{order:2;margin-left:auto;margin-right:-.35rem}
+  .bar ul{order:3;width:100%;gap:.6rem 1.1rem}
+}
+
+.lang{display:flex;gap:.15rem}
+.lang button{background:none;border:0;padding:.3rem .35rem;font:500 .68rem/1 var(--sans);letter-spacing:.14em;color:var(--muted);cursor:pointer}
+.lang button[aria-pressed="true"]{color:var(--fg);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--accent)}
+.lang button:hover{color:var(--fg)}
+
+/* portada */
+.hero{position:relative;aspect-ratio:2000/1126;max-height:calc(100vh - 3.5rem);width:100%;display:flex;align-items:flex-end;overflow:hidden;background:#1b1712}
+@supports not (aspect-ratio:1){.hero{min-height:56vw}}
+.hero > img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 55%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(24,20,15,.7) 0%,rgba(24,20,15,0) 38%),linear-gradient(90deg,rgba(24,20,15,.55) 0%,rgba(24,20,15,0) 40%)}
+.hero-text{position:relative;z-index:1;width:100%;padding-block:clamp(1.5rem,5vw,5rem);color:#f4efe6}
+.hero .label{color:rgba(244,239,230,.75)}
+.hero h1{margin:.9rem 0 0;font:italic 500 clamp(3rem,8vw,6.5rem)/.95 var(--serif);letter-spacing:-.015em;text-wrap:balance}
+.hero h1 em{font-style:italic;color:#d9cba4;display:block}
+.hero p{margin:1.25rem 0 1.75rem;max-width:26rem;color:rgba(244,239,230,.85)}
+.hero .btn{border-color:#f4efe6;color:#f4efe6}
+.hero .btn:hover{background:#f4efe6;color:#2a2620}
+@media (max-width:720px){
+  .hero{aspect-ratio:4/5;max-height:calc(100svh - 6rem);min-height:26rem}
+  .hero > img{object-position:52% 40%}
+  .hero::after{background:linear-gradient(0deg,rgba(24,20,15,.85) 0%,rgba(24,20,15,.45) 35%,rgba(24,20,15,0) 60%)}
+  .hero-text{padding-block:1.5rem 2rem}
+  .hero h1{font-size:clamp(2.6rem,12vw,3.6rem)}
+  .hero p{margin:.9rem 0 1.25rem;font-size:.98rem}
+}
+.btn{display:inline-block;border-radius:.4rem;font:500 .75rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;padding:1rem 1.5rem;border:1px solid var(--fg);transition:background .2s,color .2s}
+.btn:hover{background:var(--fg);color:var(--bg)}
+.btn.small{padding:.75rem 1.1rem;font-size:.68rem}
+.social{display:flex;gap:1.5rem;flex-wrap:wrap}
+.social a{font:500 .7rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.social a:hover{color:var(--fg)}
+
+/* secciones */
+section{padding-block:clamp(4.5rem,10vw,7rem);border-top:1px solid var(--line)}
+.sh{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap;margin-bottom:2.5rem}
+h2{margin:0;font:500 clamp(2.2rem,6vw,3.4rem)/1 var(--serif)}
+h3{margin:0;font:400 1.4rem/1.2 var(--serif)}
+
+.bio{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(2rem,5vw,3.5rem)}
+.bio > div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:0 clamp(1.5rem,5vw,4rem);align-items:start}
+.bio > img{order:2}
+.bio > div .lead{grid-column:1;grid-row:1 / span 3;margin:0}
+.bio > div p:not(.lead){grid-column:2}
+.portrait{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:1248/832;object-fit:cover;object-position:center;background:var(--raise)}
+.bio p{margin:0 0 1.2rem;max-width:36rem}
+.bio .lead{font:400 1.5rem/1.45 var(--serif)}
+
+/* proyectos */
+.artist{display:inline-flex;align-items:center;gap:.4em;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:.22em;text-decoration-thickness:1px;transition:color .2s,text-decoration-color .2s}
+.artist::after{content:"";flex:none;width:.6em;height:.6em;background:var(--muted);opacity:.7;-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222%22%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%2218%22%20height%3D%2218%22%20rx%3D%225%22/%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%224%22/%3E%3Ccircle%20cx%3D%2217.3%22%20cy%3D%226.7%22%20r%3D%22.6%22%20fill%3D%22%23000%22/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222%22%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%2218%22%20height%3D%2218%22%20rx%3D%225%22/%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%224%22/%3E%3Ccircle%20cx%3D%2217.3%22%20cy%3D%226.7%22%20r%3D%22.6%22%20fill%3D%22%23000%22/%3E%3C/svg%3E") center/contain no-repeat;transition:background .2s,opacity .2s}
+.artist:hover{color:var(--accent);text-decoration-color:var(--accent)}
+.artist:hover::after{background:var(--accent);opacity:1}
+@media (max-width:720px){.artist{gap:.45em}.artist::after{width:max(.9em,15px);height:max(.9em,15px);opacity:.85}}
+.projects{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.projects li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5rem 2rem;align-items:baseline;padding-block:1.5rem;border-bottom:1px solid var(--line)}
+.projects h3{font-size:clamp(1.4rem,3.5vw,1.8rem)}
+.projects p{margin:.3rem 0 0;color:var(--accent);font:500 .78rem/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.projects .label{text-align:right;max-width:22rem;line-height:1.6}
+@media (max-width:720px){.projects li{grid-template-columns:1fr;gap:.25rem;padding-block:.85rem}.projects h3{font-size:1.15rem}.projects p{margin-top:.15rem;font-size:.68rem}.projects .label{text-align:left;max-width:none;font-size:.62rem;line-height:1.5;letter-spacing:.14em}}
+
+/* directos */
+.shows{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.shows li{display:grid;grid-template-columns:5.5rem minmax(0,1.3fr) minmax(0,1.3fr) minmax(0,.7fr) 7rem;gap:1.25rem;align-items:center;padding-block:1.4rem;border-bottom:1px solid var(--line)}
+.shows h3{font-weight:600}
+.shows .crew-list{display:block;list-style:none;margin:.4rem 0 0;padding:0;color:var(--muted);font-size:.85rem;line-height:1.5}
+.shows .crew-list li{display:block;position:relative;padding:0 0 0 .9em;border:0}
+.shows .crew-list li::before{content:"·";position:absolute;left:.1em;font-weight:700;opacity:.8}
+.shows .venue,.shows .city{color:var(--muted);font-size:.95rem;min-width:0}
+.shows li > .btn,.shows li > .nob{justify-self:end}
+.shows li > :last-child:not(.btn){grid-column:span 1}
+.date{display:grid;line-height:1}
+.date b{font:400 2.4rem/1 var(--serif);font-variant-numeric:lining-nums tabular-nums}
+.date span{margin-top:.35rem}
+.shows .where{min-width:0}
+.shows li.yr{display:block;padding-block:2rem .7rem}.shows li.yr:first-child{padding-top:0}.shows:has(> .yr:first-child){border-top:0}.shows li.yr span{font:600 clamp(1.9rem,4.5vw,2.3rem)/1 var(--serif);color:var(--accent);letter-spacing:-.01em}
+@media (min-width:721px){.shows{display:grid;grid-template-columns:4.5rem minmax(0,1.4fr) minmax(0,1fr) minmax(0,.8fr);column-gap:clamp(1.5rem,4vw,3rem);width:100%}.shows li{grid-column:1 / -1;grid-template-columns:subgrid;column-gap:clamp(1.5rem,4vw,3rem);row-gap:0}.shows li.yr{display:block}.shows.has-btn{grid-template-columns:4.5rem minmax(0,1.4fr) minmax(0,1fr) minmax(0,.8fr) auto}.shows .venue{text-align:left}.shows .city{grid-column:auto;text-align:right}.shows li{align-items:start}.shows .venue,.shows .city{padding-top:.3rem}.shows .date{padding-top:.05rem}.shows li > .btn{grid-column:auto}.shows li > .nob{display:none}}
+
+.note{margin-top:1rem;color:var(--muted);font-size:.85rem}
+
+/* música */
+.release{display:grid;grid-template-columns:minmax(0,1fr)}
+.release p{margin:.75rem 0 1.5rem;color:var(--muted);max-width:30rem}
+.stream{display:flex;gap:.75rem;flex-wrap:wrap}
+
+/* vídeos */
+.videos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 1.5rem}
+.video{display:grid;gap:.75rem;min-width:0}
+.thumb{aspect-ratio:16/9;max-width:100%;background:linear-gradient(135deg,#d9cfbd,#c9bca6);display:grid;place-items:center;transition:opacity .2s}
+.thumb i{width:3rem;height:3rem;border:1px solid var(--fg);background:rgba(236,229,216,.8);color:var(--fg);border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:.8rem;padding-left:.15rem}
+.video:hover .thumb{opacity:.8}
+.video h3{font-size:1.1rem}
+.thumb iframe{width:100%;height:100%;border:0;display:block}
+.video.playing{cursor:default}
+
+/* equipo */
+.gear{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5rem 3rem;align-items:start}
+.gear-col h3{font-size:1.3rem;padding-bottom:.8rem;border-bottom:1px solid var(--fg)}
+.gear dl{margin:0}
+.gear dl > div{display:flex;justify-content:space-between;gap:1rem;padding-block:1.1rem;border-bottom:1px solid var(--line)}
+.gear dd{margin:0;text-align:right}
+
+/* endorsements */
+.endorse-in{display:grid;justify-items:center;text-align:center;gap:1.25rem;margin-top:3.5rem;padding-block:clamp(3rem,6vw,4.5rem);border-top:1px solid var(--line)}
+#equipo{padding-bottom:0}
+.endorse-logo{display:block;width:min(11rem,48%);transition:opacity .2s}
+.endorse-logo:hover{opacity:.8}
+.endorse-logo img{display:block;width:100%;height:auto}
+.endorse-in p{margin:0;color:var(--muted)}
+
+.player{margin-bottom:2rem}
+.player-tabs{display:flex;gap:.25rem;margin-bottom:.75rem}
+.player-tabs button{background:none;border:1px solid var(--line);border-radius:.4rem;color:var(--muted);font:500 .7rem/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;padding:.6rem .9rem;cursor:pointer;transition:color .2s,border-color .2s,background .2s}
+.player-tabs button[aria-selected="true"]{background:var(--fg);border-color:var(--fg);color:var(--bg)}
+.player-tabs button:hover{color:var(--fg);border-color:var(--fg)}
+.player-tabs button[aria-selected="true"]:hover{color:var(--bg)}
+.pl{display:block;width:100%;max-width:100%;border:0;border-radius:12px;background:var(--raise)}
+.pl[hidden]{display:none}
+.tracks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+@media (max-width:720px){.tracks{grid-template-columns:1fr}}
+
+/* fotos */
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem}
+.gallery .feat{grid-column:1 / -1}
+.gallery .feat img{aspect-ratio:16/9}
+.gallery .ph{display:block;overflow:hidden;background:var(--raise)}
+.gallery img{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;transition:transform .5s ease}
+.gallery .ph:hover img{transform:scale(1.03)}
+@media (max-width:720px){.gallery{gap:.5rem;grid-template-columns:repeat(2,minmax(0,1fr))}}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(20,17,13,.95);display:flex;align-items:center;justify-content:center;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+.lb[hidden]{display:none}
+.lb img{max-width:min(92vw,1600px);max-height:86vh;width:auto;height:auto;box-shadow:0 10px 40px rgba(0,0,0,.4)}
+.lb button{position:absolute;background:none;border:0;color:#f4efe6;font:300 2.6rem/1 var(--sans);cursor:pointer;padding:1rem;opacity:.8}
+.lb button:hover{opacity:1}
+.lb-close{top:calc(env(safe-area-inset-top,0px) + .25rem);right:.5rem;font-size:1.6rem!important}
+.lb-prev{left:.25rem;top:50%;transform:translateY(-50%)}
+.lb-next{right:.25rem;top:50%;transform:translateY(-50%)}
+@media (prefers-reduced-motion:reduce){.gallery img{transition:none}}
+
+/* instagram */
+#instagram{padding-block:clamp(2.75rem,5.5vw,4rem)}
+.ig-in{display:grid;justify-items:center;text-align:center;gap:.7rem}
+.ig-label{display:inline-flex;align-items:center;gap:.55rem}
+.ig-label svg{width:1.5rem;height:1.5rem}
+.ig-handle{margin:0;font:400 clamp(1.5rem,6vw,2.3rem)/1.15 var(--serif);letter-spacing:-.01em}
+.ig-handle a{transition:color .2s}.ig-handle a:hover{color:var(--accent)}
+.ig-txt{margin:0;color:var(--muted);max-width:30rem}
+.ig-follow{margin-top:.35rem}
+.ig-posts:empty{display:none}
+.ig-posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:2rem;align-items:start}
+.ig-posts .instagram-media{min-width:0!important;max-width:100%!important;width:100%!important;margin:0!important}
+@media (max-width:900px){.ig-posts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.ig-posts{grid-template-columns:1fr}}
+
+/* servicios */
+.services{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}
+.srv{background:var(--raise);padding:clamp(1.5rem,4vw,2.25rem);display:flex;flex-direction:column;gap:1rem;min-width:0;border-radius:.6rem;transition:transform .25s,box-shadow .25s}
+.srv:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(42,38,32,.08)}
+.srv-top{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:.35rem}
+.srv-ic{display:grid;place-items:center;width:3rem;height:3rem;border-radius:50%;background:var(--bg);color:var(--accent)}
+.srv-ic svg{width:1.45rem;height:1.45rem}
+.srv-tag{font:500 .62rem/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:.5rem .8rem;white-space:nowrap}
+.srv h3{font-size:1.6rem}
+.srv p{margin:0;max-width:34rem}
+.srv ul{margin:0;padding:0;list-style:none;display:grid;gap:.45rem}
+.srv li{padding-left:1.5rem;position:relative;color:var(--muted)}
+.srv li::before{content:"";position:absolute;left:.1rem;top:.55em;width:.55rem;height:.3rem;border-left:1.5px solid var(--accent);border-bottom:1.5px solid var(--accent);transform:rotate(-45deg)}
+.srv-price{font:400 1.45rem/1 var(--serif);margin-right:auto}
+.srv-actions{margin-top:auto;padding-top:1.1rem;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.25rem}
+.srv-mail{font-size:.9rem;text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:.2em}
+@media (max-width:720px){.services{grid-template-columns:1fr;gap:1rem}}
+
+/* contacto */
+.contacts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 3rem}
+.contacts > div{display:grid;gap:.6rem;align-content:start;min-width:0}
+.contacts > div:nth-child(3){grid-column:1 / -1}
+@media (min-width:960px){.contacts{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0}.contacts .icons{gap:.5rem;flex-wrap:nowrap}.contacts .icon-btn{width:2.75rem;height:2.75rem}.contacts > div{padding:0 2.25rem;border-left:1px solid var(--line)}.contacts > div:first-child{padding-left:0;border-left:0}.contacts > div:nth-child(3){grid-column:auto;padding-right:0}}
+.icons{display:flex;flex-wrap:nowrap;gap:.6rem;margin-top:.3rem}
+.icon-btn{display:grid;place-items:center;width:3rem;height:3rem;border:1px solid var(--line);border-radius:50%;background:#fff;transition:border-color .2s,transform .2s,box-shadow .2s}
+.icon-btn svg{width:1.35rem;height:1.35rem;display:block}
+.icon-btn:hover{border-color:var(--muted);transform:translateY(-2px);box-shadow:0 4px 12px rgba(42,38,32,.12)}
+.contacts .v{font:400 clamp(1.15rem,3vw,1.45rem)/1.3 var(--serif);word-break:break-word}
+.contacts .ig{display:inline-flex;align-items:center;gap:.55rem;font:400 clamp(1.15rem,3vw,1.45rem)/1.3 var(--serif);letter-spacing:0;transition:color .2s}
+.ig svg{flex:none;width:1.1em;height:1.1em;border-radius:.26em}
+.mail{transition:color .2s}
+.contacts > div:first-child{container-type:inline-size}
+.contacts .mail{white-space:nowrap;word-break:normal;font-size:clamp(1rem,4vw,1.45rem);font-size:min(1.45rem,6cqi)}
+.mail:hover{color:var(--accent)}
+.contacts .ig:hover{color:var(--accent)}
+.copy{justify-self:start;background:none;border:0;border-bottom:1px solid var(--muted);color:var(--muted);font:500 .68rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;padding:0 0 .35rem;cursor:pointer}
+.copy:hover{color:var(--fg);border-color:var(--fg)}
+footer{padding-block:2.5rem;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:center;text-align:center;gap:1rem;flex-wrap:wrap;align-items:center}
+
+@media (max-width:720px){
+  .bio,.release,.gear,.contacts{grid-template-columns:1fr}
+  .bio > div{grid-template-columns:1fr}
+  .bio > div .lead{grid-row:auto;margin-bottom:1.2rem}
+  .bio > div p:not(.lead){grid-column:1}
+  .portrait{aspect-ratio:3/2;object-position:center}
+  .videos{grid-template-columns:1fr}
+  .shows li{grid-template-columns:3.3rem minmax(0,1fr) auto;gap:0 .9rem;grid-template-rows:auto 1fr;padding-block:.8rem;align-items:start}
+  .shows .date{grid-row:1 / span 2;align-self:start}
+  .shows .date b{font-size:1.65rem}
+  .shows .date span{margin-top:.2rem;font-size:.62rem}
+  .shows .where{grid-column:2;grid-row:1 / span 2}
+  .shows h3{font-size:1.05rem}
+  .shows .venue{grid-column:3;grid-row:1;font-size:.85rem;text-align:right;max-width:10.5rem;line-height:1.3;align-self:start}
+  .shows .city{grid-column:3;grid-row:2;font-size:.85rem;text-align:right;max-width:10.5rem;line-height:1.3;align-self:start}
+  .shows li > .btn{grid-column:2 / span 2;grid-row:3;justify-self:start;margin-top:.35rem;padding:.55rem .8rem}
+  .shows li > .nob{display:none}
+}
+/* animaciones */
+/* lema de la portada */
+.hero p.tag{margin:1.1rem 0 1.9rem;max-width:none;font:500 .78rem/1.2 var(--sans);letter-spacing:.34em;text-transform:uppercase;color:rgba(244,239,230,.88)}
+@media (max-width:720px){.hero p.tag{margin:.9rem 0 1.4rem;font-size:.7rem;letter-spacing:.28em}}
+@keyframes revealUp{from{opacity:0;transform:translateY(1.6rem)}to{opacity:1;transform:none}}
+@keyframes heroZoom{from{transform:scale(1.09)}to{transform:scale(1)}}
+@keyframes heroRise{from{opacity:0;transform:translateY(1.5rem)}to{opacity:1;transform:none}}
+@keyframes lineGrow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.hero > img{animation:heroZoom 2.6s cubic-bezier(.16,.6,.2,1) both}
+.hero h1{animation:heroRise 1.2s .25s cubic-bezier(.22,.61,.36,1) both}
+.hero h1 em{animation:heroRise 1.3s .5s cubic-bezier(.22,.61,.36,1) both}
+.hero p{animation:heroRise 1.1s .85s cubic-bezier(.22,.61,.36,1) both}
+.hero .btn{animation:heroRise 1.1s 1.05s cubic-bezier(.22,.61,.36,1) both}
+.hero-text{opacity:calc(1 - var(--hs,0)*.85);transform:translateY(calc(var(--hs,0)*2.5rem));will-change:opacity,transform}
+html.js .rv:not(.in),html.js .rv-stag:not(.in) > *{opacity:0}
+html.js .rv.in,html.js .rv-stag.in > *{animation:revealUp 1s cubic-bezier(.22,.61,.36,1) backwards}
+html.js .rv-stag.in > :nth-child(2){animation-delay:90ms}html.js .rv-stag.in > :nth-child(3){animation-delay:180ms}html.js .rv-stag.in > :nth-child(4){animation-delay:270ms}html.js .rv-stag.in > :nth-child(5){animation-delay:360ms}html.js .rv-stag.in > :nth-child(6){animation-delay:450ms}html.js .rv-stag.in > :nth-child(7){animation-delay:540ms}html.js .rv-stag.in > :nth-child(8){animation-delay:630ms}html.js .rv-stag.in > :nth-child(9){animation-delay:720ms}html.js .rv-stag.in > :nth-child(10){animation-delay:810ms}html.js .rv-stag.in > :nth-child(11){animation-delay:900ms}html.js .rv-stag.in > :nth-child(12){animation-delay:990ms}
+.sh{position:relative}
+html.js .sh::after{content:"";position:absolute;left:0;bottom:-1.1rem;width:3.5rem;height:1px;background:var(--accent);transform-origin:left;transform:scaleX(0)}
+html.js .sh.in::after{animation:lineGrow 1s .35s cubic-bezier(.22,.61,.36,1) forwards}
+#contacto .sh::after{left:50%;margin-left:-1.75rem}
+.bar::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:var(--accent);transform-origin:left;transform:scaleX(var(--p,0))}
+.bar .wrap{transition:padding .5s cubic-bezier(.22,.61,.36,1)}
+.bar.scrolled .wrap{padding-block:.7rem}
+.bar ul a{position:relative}
+.bar ul a::after{content:"";position:absolute;left:0;right:0;bottom:-.5rem;height:1px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .5s cubic-bezier(.22,.61,.36,1)}
+.bar ul a:hover::after,.bar ul a.on::after{transform:scaleX(1)}
+.bar ul a.on{color:var(--fg)}
+@media (prefers-reduced-motion:reduce){html.js .rv:not(.in),html.js .rv-stag:not(.in) > *{opacity:1}html.js .rv.in,html.js .rv-stag.in > *,.hero *,.hero > img{animation:none!important}html.js .sh::after{transform:scaleX(1)}.hero-text{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+#musica .sub{display:flex;align-items:center;gap:1rem;font:400 clamp(1.35rem,3vw,1.7rem)/1.1 var(--serif);margin:0 0 1.1rem}#musica .sub::after{content:"";flex:1;height:1px;background:var(--line)}#musica .sub-v{margin-top:clamp(2.5rem,6vw,3.75rem)}
+@media (min-width:721px){.projects li{padding-block:1rem}.projects h3{font-size:1.5rem}.projects p{margin-top:.15rem}.projects .label{max-width:34rem}.shows li{padding-block:.85rem}.shows .date b{font-size:1.85rem}.shows li.yr{padding-block:.4rem .6rem}}
+#contacto{padding-block:clamp(3rem,6vw,4.5rem)}#contacto .sh{justify-content:center;text-align:center}#contacto .contacts{width:max-content;max-width:100%;margin-inline:auto}#contacto .contacts > div{justify-items:center;text-align:center}#contacto .copy{justify-self:center}#contacto .icons{justify-content:center}@media (min-width:721px){#contacto .contacts > div:first-child{container-type:normal}#contacto .contacts .mail{font-size:1.45rem}}
+</style>
+</head>
+<body>
+
+<script>
+(function(){
+  // Al recargar, empezar siempre arriba (sin restaurar el scroll ni saltar a #secciones)
+  try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch(e) {}
+  if (location.hash) { try { history.replaceState(null, '', location.pathname + location.search); } catch(e) {} }
+  var top = function(){ window.scrollTo(0, 0); };
+  top(); window.addEventListener('load', top);
+})();
+</script>
+<header class="bar">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="Martín Laportilla, home"><span class="logo-mono" aria-hidden="true">M<em>L</em></span><span class="logo-name" aria-hidden="true">Martín <em>Laportilla</em></span></a>
+    <ul>
+      <li><a href="#bio">Bio</a></li>
+      <li><a href="#directos" data-i18n="nav_live">Concerts</a></li>
+      <li><a href="#proyectos" data-i18n="nav_proj">Projects</a></li>
+      <li><a href="#servicios" data-i18n="nav_services">Services</a></li>
+      <li><a href="#musica" data-i18n="nav_video">Music</a></li>
+      <li><a href="#fotos" data-i18n="nav_photos">Photos</a></li>
+      <li><a href="#contacto" data-i18n="nav_contact">Contact</a></li>
+    </ul>
+    <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es">ES</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="ca">CA</button><button type="button" data-lang="pt">PT</button></div>
+  </div>
+</header>
+
+<div class="hero">
+  <img src="/img/portada-hd.jpg" alt="Martín Laportilla recording bass in the studio" width="2000" height="1126">
+  <div class="wrap hero-text">
+    <h1>Martín <em>Laportilla</em></h1>
+    <p class="tag" data-i18n="tagline">Professional bass player</p>
+    <a class="btn" href="#contacto" data-i18n="nav_contact">Contact</a>
+  </div>
+</div>
+
+<section id="bio">
+  <div class="wrap">
+    <div class="sh"><h2>Bio</h2></div>
+    <div class="bio">
+      <div>
+        <p class="lead">Argentine bassist based in Spain since 1999. His playing blends jazz, soul, pop, Brazilian music and Latin rhythms, with a sound defined by rhythmic depth, precision and sensitivity.</p>
+        <p>He has played with artists such as Saulo Fernandes, Margareth Menezes, Paula Lima, Jair Oliveira, Gabriel Grossi, Aca Seca Trío, Andrés Beeuwsaert and Nella Rojas, and has recorded with Paquito D'Rivera, Bobby Shew, Luis Salinas and Perico Sambeat, among others.</p>
+        <p>On the Spanish scene he has shared the stage with Silvia Perez Cruz, Rita Payés, Marco Mezquida, Juan Gómez “Chicuelo”, José Reinoso, Albert Bover, Ernesto Aurignac and Raynald Colom, to name just a few. Today he is part of several Barcelona-based projects that take him to festivals and clubs around the world.</p>
+        <p>In 2026 he launched Portrait of Jaco, his own project devoted to the music of Jaco Pastorius, alongside Lluc Casares, Antonio Mazzei, David Xirgu and Juan Berbín.</p>
+        <p>He is an official artist of D'Addario, the world's leading string maker.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="directos">
+  <div class="wrap">
+    <div class="sh"><h2 data-i18n="upcoming_title">Upcoming concerts</h2></div>
+    <ul class="shows" id="shows"></ul>
+    <p class="note" id="shows-empty" hidden data-i18n="nodates">No dates announced right now. For bookings, get in touch.</p>
+    <script id="shows-data" type="application/json">[{"fecha": "2026-10-29", "lugar": "23 Robadors", "ciudad": "Barcelona", "con": "Portrait of Jaco", "entradas": ""}, {"fecha": "2026-10-30", "lugar": "Club del Disco", "ciudad": "Barcelona", "con": "Cirilo Fernández", "entradas": ""}, {"fecha": "2026-11-06", "lugar": "Cafè del Teatre", "ciudad": "Lleida", "con": "Cirilo Fernández", "entradas": ""}, {"fecha": "2026-11-08", "lugar": "The Over", "ciudad": "Barcelona", "con": "Carolina Merlo", "entradas": ""}, {"fecha": "2026-11-11", "lugar": "Café Berlín", "ciudad": "Madrid", "con": "Cirilo Fernández", "entradas": ""}, {"fecha": "2026-11-12", "lugar": "Club del Disco", "ciudad": "Barcelona", "con": "Cirilo Fernández", "entradas": ""}, {"fecha": "2026-12-10", "lugar": "23 Robadors", "ciudad": "Barcelona", "con": "Guillermo Calliero", "entradas": ""}, {"fecha": "2026-12-26", "lugar": "Sunset Jazz Club", "ciudad": "Girona", "con": "Portrait of Jaco", "entradas": ""}]</script>
+  </div>
+</section>
+
+<section id="proyectos">
+  <div class="wrap">
+    <div class="sh"><h2 data-i18n="nav_proj">Projects</h2></div>
+    <ul class="projects">
+      <li><div><h3><a class="artist" href="https://www.instagram.com/saulofernandes/" target="_blank" rel="noopener">Saulo Fernandes</a></h3><p>Axé Music · Brazil · Pop</p></div><span class="label">European tour 2019–2026 · Australia 2024</span></li>
+      <li><div><h3><a class="artist" href="https://www.instagram.com/caromerlomusica/" target="_blank" rel="noopener">Carolina Merlo</a></h3><p>Pop · Jazz</p></div><span class="label">Album recording · Tour 2026</span></li>
+      <li><div><h3>Portrait of Jaco</h3><p>Jaco Pastorius Music</p></div><span class="label">Tour 2026</span></li>
+      <li><div><h3><a class="artist" href="https://www.instagram.com/guillermocalliero/" target="_blank" rel="noopener">Guillermo Calliero</a></h3><p>Jazz · Latin · Brazil</p></div><span class="label">Spain tour 2007–2026 · Argentina 2007, 2009 &amp; 2018</span></li>
+      <li><div><h3><a class="artist" href="https://www.instagram.com/claudiabardagi/" target="_blank" rel="noopener">Claudia Bardagí</a></h3><p>Jazz · Pop</p></div><span class="label">Spain tour 2018–2026</span></li>
+      <li><div><h3><a class="artist" href="https://www.instagram.com/manucontrera/" target="_blank" rel="noopener">Manuel Contrera</a></h3><p>Jazz · Latin</p></div><span class="label">Spain tour 2024–2026</span></li>
+      <li><div><h3><a class="artist" href="https://www.instagram.com/indeeofficial/" target="_blank" rel="noopener">Indee</a></h3><p>Hip Hop · Jazz</p></div><span class="label">Spain tour 2021–2026</span></li>
+      <li><div><h3><a class="artist" href="https://www.instagram.com/jurandirds6/" target="_blank" rel="noopener">Jurandir Da Silva</a></h3><p>Jazz · Brazil</p></div><span class="label">Album recording · Spain tour 2013–2026</span></li>
+      <li><div><h3><a class="artist" href="https://www.instagram.com/chibi_fernandez/" target="_blank" rel="noopener">Cirilo Fernández</a></h3><p>Modern Jazz</p></div><span class="label">Spain tour 2026</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="servicios">
+  <div class="wrap">
+    <div class="sh"><h2 data-i18n="srv_title">Lessons &amp; recordings</h2></div>
+    <div class="services">
+      <article class="srv">
+        <div class="srv-top"><span class="srv-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></span><span class="srv-tag" data-i18n="srv_l_tag">In person · Online</span></div>
+        <h3 data-i18n="srv_lessons">Bass lessons</h3>
+        <p data-i18n="srv_lessons_txt">Electric bass lessons for all levels, in person in Barcelona or online.</p>
+        <ul><li data-i18n="srv_l1">Technique, groove and tone</li><li data-i18n="srv_l2">Reading and harmony for bass</li><li data-i18n="srv_l3">Jazz, Brazilian music, Latin and pop</li></ul>
+        <div class="srv-actions"><a class="btn small" href="/clases-de-bajo/" data-i18n="srv_more">More info →</a></div>
+      </article>
+      <article class="srv">
+        <div class="srv-top"><span class="srv-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15v-3a9 9 0 0 1 18 0v3"/><rect x="3" y="14" width="4" height="7" rx="1.5"/><rect x="17" y="14" width="4" height="7" rx="1.5"/></svg></span><span class="srv-tag" data-i18n="srv_r_tag">Remote · Studio</span></div>
+        <h3 data-i18n="srv_rec">Remote recording</h3>
+        <p data-i18n="srv_rec_txt">I record bass lines for your songs, in the studio or remotely, for productions anywhere in the world.</p>
+        <ul><li data-i18n="srv_r1">4- and 5-string bass and upright sound</li><li data-i18n="srv_r2">Clean tracks, ready to mix</li><li data-i18n="srv_r3">Send me the song and I’ll send you a quote</li></ul>
+        <div class="srv-actions"><a class="btn small" href="/en/bass-recording/" data-i18n="srv_more">More info →</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="musica">
+  <div class="wrap">
+    <div class="sh"><h2 data-i18n="nav_video">Music</h2></div>
+    <h3 class="sub"><span data-i18n="mus_listen">Audio</span></h3>
+    <div class="player">
+      <div class="player-tabs" role="tablist">
+        <button type="button" role="tab" data-p="spotify" aria-selected="true">Spotify</button>
+        <button type="button" role="tab" data-p="apple" aria-selected="false">Apple Music</button>
+      </div>
+      <div class="tracks">
+      <div class="track">
+        <iframe class="pl" data-p="spotify" title="Salsita for Luis – Spotify" src="https://open.spotify.com/embed/track/14lWyuqgdS9F3FSaZlF1I4?utm_source=generator" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <iframe class="pl" data-p="apple" title="Salsita for Luis – Apple Music" data-src="https://embed.music.apple.com/es/album/salsita-for-luis-feat-federico-mazzanti-luis-salinas/1225576048?i=1225576577" height="175" frameborder="0" allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" hidden></iframe>
+      </div>
+      <div class="track">
+        <iframe class="pl" data-p="spotify" title="Me enamoré – Spotify" src="https://open.spotify.com/embed/track/0mEvUVkaXQ5gb956IjNMg2?utm_source=generator" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <iframe class="pl" data-p="apple" title="Me enamoré – Apple Music" data-src="https://embed.music.apple.com/es/album/me-enamor%C3%A9/1614890143?i=1614890148" height="175" frameborder="0" allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" hidden></iframe>
+      </div>
+      <div class="track">
+        <iframe class="pl" data-p="spotify" title="Young Coconut Water – Spotify" src="https://open.spotify.com/embed/track/1E7ZvkD99alLfB208P4mRo?utm_source=generator" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <iframe class="pl" data-p="apple" title="Young Coconut Water – Apple Music" data-src="https://embed.music.apple.com/es/album/young-coconut-water-feat-annie-goodchild-dave-bianchi/1407149168?i=1407150046" height="175" frameborder="0" allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" hidden></iframe>
+      </div>
+      <div class="track">
+        <iframe class="pl" data-p="spotify" title="Tants de secrets – Spotify" src="https://open.spotify.com/embed/track/4abadLse8UCGKeiHYuHrlv?utm_source=generator" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        <iframe class="pl" data-p="apple" title="Tants de secrets – Apple Music" data-src="https://embed.music.apple.com/es/album/tants-de-secrets/1766557252?i=1766557253" height="175" frameborder="0" allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" hidden></iframe>
+      </div>
+      </div>
+    </div>
+    <h3 class="sub sub-v"><span data-i18n="mus_videos">Videos</span></h3>
+    <div class="videos">
+      <a class="video" href="https://www.youtube.com/watch?v=_Y9FP8bPt90" target="_blank" rel="noopener" data-yt="_Y9FP8bPt90"><div class="thumb" style="background-image:url('https://i.ytimg.com/vi/_Y9FP8bPt90/hqdefault.jpg'),linear-gradient(135deg,#d9cfbd,#c9bca6);background-size:cover;background-position:center"><i aria-hidden="true">▶</i></div><h3>Guillermo Calliero · Milonjazz con Paquito D'Rivera</h3></a>
+      <a class="video" href="https://www.youtube.com/watch?v=rFVY3guretA" target="_blank" rel="noopener" data-yt="rFVY3guretA"><div class="thumb" style="background-image:url('https://i.ytimg.com/vi/rFVY3guretA/hqdefault.jpg'),linear-gradient(135deg,#d9cfbd,#c9bca6);background-size:cover;background-position:center"><i aria-hidden="true">▶</i></div><h3>Saulo · Não Precisa Mudar</h3></a>
+      <a class="video" href="https://www.youtube.com/watch?v=5zkQnwMKlJU" target="_blank" rel="noopener" data-yt="5zkQnwMKlJU"><div class="thumb" style="background-image:url('https://i.ytimg.com/vi/5zkQnwMKlJU/hqdefault.jpg'),linear-gradient(135deg,#d9cfbd,#c9bca6);background-size:cover;background-position:center"><i aria-hidden="true">▶</i></div><h3>Portrait of Jaco</h3></a>
+      <a class="video" href="https://www.youtube.com/watch?v=1S-htzWe93Q" target="_blank" rel="noopener" data-yt="1S-htzWe93Q"><div class="thumb" style="background-image:url('https://i.ytimg.com/vi/1S-htzWe93Q/hqdefault.jpg'),linear-gradient(135deg,#d9cfbd,#c9bca6);background-size:cover;background-position:center"><i aria-hidden="true">▶</i></div><h3>X Levy · Milagre dos Peixes (Barcelona Sessions)</h3></a>
+      <a class="video" href="https://www.youtube.com/watch?v=KHNFGHWi_EM" target="_blank" rel="noopener" data-yt="KHNFGHWi_EM"><div class="thumb" style="background-image:url('https://i.ytimg.com/vi/KHNFGHWi_EM/hqdefault.jpg'),linear-gradient(135deg,#d9cfbd,#c9bca6);background-size:cover;background-position:center"><i aria-hidden="true">▶</i></div><h3>Rita Payés &amp; Lucía Fumero Quartet</h3></a>
+      <a class="video" href="https://www.youtube.com/watch?v=TAQ3O7q9OPE" target="_blank" rel="noopener" data-yt="TAQ3O7q9OPE"><div class="thumb" style="background-image:url('https://i.ytimg.com/vi/TAQ3O7q9OPE/hqdefault.jpg'),linear-gradient(135deg,#d9cfbd,#c9bca6);background-size:cover;background-position:center"><i aria-hidden="true">▶</i></div><h3>Manu Contrera · Buenos días</h3></a>
+    </div>
+  </div>
+</section>
+
+<section id="fotos">
+  <div class="wrap">
+    <div class="sh"><h2 data-i18n="nav_photos">Photos</h2></div>
+    <div class="gallery">
+      <a class="ph feat" href="/img/galeria/foto-saulo.jpg" data-i="0"><img src="/img/galeria/foto-saulo-wide.jpg" alt="Martín Laportilla live with Saulo Fernandes by the sea" width="1600" height="900" loading="lazy"></a>
+      <a class="ph" href="/img/galeria/foto-aylin.jpg" data-i="1"><img src="/img/galeria/foto-aylin-mini.jpg" alt="Martín Laportilla on stage with Aylin" width="900" height="600" loading="lazy"></a>
+      <a class="ph" href="/img/galeria/foto-quintero.jpg" data-i="2"><img src="/img/galeria/foto-quintero-mini.jpg" alt="Martín Laportilla with Quintero" width="900" height="600" loading="lazy"></a>
+      <a class="ph" href="/img/galeria/foto-1.jpg" data-i="3"><img src="/img/galeria/foto-1-mini.jpg" alt="Martín Laportilla in concert with a Fender Jazz Bass" width="900" height="600" loading="lazy"></a>
+      <a class="ph" href="/img/galeria/foto-2.jpg" data-i="4"><img src="/img/galeria/foto-2-mini.jpg" alt="Martín Laportilla playing bass outdoors" width="900" height="600" loading="lazy"></a>
+      <a class="ph" href="/img/galeria/foto-3.jpg" data-i="5"><img src="/img/galeria/foto-3-mini.jpg" alt="Martín Laportilla live in a concert hall" width="900" height="600" loading="lazy"></a>
+      <a class="ph" href="/img/galeria/foto-4.jpg" data-i="6"><img src="/img/galeria/foto-4-mini.jpg" alt="Martín Laportilla playing in a club" width="900" height="600" loading="lazy"></a>
+    </div>
+  </div>
+</section>
+
+<div class="lb" id="lb" hidden>
+  <button class="lb-close" type="button" aria-label="Cerrar">✕</button>
+  <button class="lb-prev" type="button" aria-label="Anterior">‹</button>
+  <img alt="">
+  <button class="lb-next" type="button" aria-label="Siguiente">›</button>
+</div>
+
+<section id="instagram" class="ig-band">
+  <div class="wrap">
+    <div class="ig-in">
+      <span class="label ig-label"><svg viewBox="0 0 24 24" aria-hidden="true"><defs><radialGradient id="igr3" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#fdf497"/><stop offset=".05" stop-color="#fdf497"/><stop offset=".45" stop-color="#fd5949"/><stop offset=".6" stop-color="#d6249f"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><path fill="url(#igr3)" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>Instagram</span>
+      <h2 class="ig-handle"><a href="https://www.instagram.com/martinlaportilla/" target="_blank" rel="noopener">@martinlaportilla</a></h2>
+      <a class="btn ig-follow" href="https://www.instagram.com/martinlaportilla/" target="_blank" rel="noopener" data-i18n="ig_btn">Follow</a>
+    </div>
+    <div class="ig-posts" id="ig-posts"></div>
+  </div>
+</section>
+
+<section id="equipo">
+  <div class="wrap">
+    <div class="sh"><h2 data-i18n="nav_gear">Gear</h2></div>
+    <div class="gear">
+      <div class="gear-col">
+        <h3 data-i18n="gear_basses">Basses</h3>
+        <dl>
+          <div><dt class="label">Bass</dt><dd>Fender Jazz Bass&nbsp;1973</dd></div>
+          <div><dt class="label">5-string bass</dt><dd>Fender Jazz Bass American Deluxe V&nbsp;(USA)</dd></div>
+          <div><dt class="label">Bass</dt><dd>Fender Precision Bass&nbsp;(USA)</dd></div>
+          <div><dt class="label">Bass · upright sound</dt><dd>Marcustico&nbsp;Bass</dd></div>
+        </dl>
+      </div>
+      <div class="gear-col">
+        <h3 data-i18n="gear_other">Sound &amp; strings</h3>
+        <dl>
+          <div><dt class="label">Preamp</dt><dd>Darkglass&nbsp;Anagram</dd></div>
+          <div><dt class="label">Preamp</dt><dd>Aguilar Tone&nbsp;Hammer</dd></div>
+          <div><dt class="label">Strings</dt><dd>D'Addario XS ·&nbsp;.045</dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="endorse-in">
+    <span class="label" data-i18n="official">Official artist</span>
+    <a class="endorse-logo" href="https://www.daddario.com/" target="_blank" rel="noopener"><img src="/img/daddario-2026.png" alt="D'Addario · When you know you know" width="800" height="421"></a>
+    </div>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="wrap">
+    <div class="sh"><h2 data-i18n="nav_contact">Contact</h2></div>
+    <div class="contacts">
+      <div>
+        <span class="label" data-i18n="booking">Booking</span>
+        <a class="v mail" id="mail" href="mailto:info@martinlaportilla.com">info@martinlaportilla.com</a>
+        <button class="copy" type="button" id="copy-mail" data-i18n="copy">Copy email</button>
+      </div>
+      <div>
+        <span class="label" data-i18n="social">Social &amp; music</span>
+        <div class="icons">
+          <a class="icon-btn" href="https://www.instagram.com/martinlaportilla/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><defs><radialGradient id="igr" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#fdf497"/><stop offset=".05" stop-color="#fdf497"/><stop offset=".45" stop-color="#fd5949"/><stop offset=".6" stop-color="#d6249f"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><path fill="url(#igr)" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a>
+          <a class="icon-btn" href="https://open.spotify.com/search/Mart%C3%ADn%20Laportilla" target="_blank" rel="noopener" aria-label="Spotify" title="Spotify"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1DB954" d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a>
+          <a class="icon-btn" href="https://music.apple.com/search?term=Mart%C3%ADn%20Laportilla" target="_blank" rel="noopener" aria-label="Apple Music" title="Apple Music"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#FA243C" d="M23.994 6.124a9.23 9.23 0 00-.24-2.19c-.317-1.31-1.062-2.31-2.18-3.043a5.022 5.022 0 00-1.877-.726 10.496 10.496 0 00-1.564-.15c-.04-.003-.083-.01-.124-.013H5.986c-.152.01-.303.017-.455.026-.747.043-1.49.123-2.193.4-1.336.53-2.3 1.452-2.865 2.78-.192.448-.292.925-.363 1.408-.056.392-.088.785-.1 1.18 0 .032-.007.062-.01.093v12.223c.01.14.017.283.027.424.05.815.154 1.624.497 2.373.65 1.42 1.738 2.353 3.234 2.801.42.127.856.187 1.293.228.555.053 1.11.06 1.667.06h11.03a12.5 12.5 0 001.57-.1c.822-.106 1.596-.35 2.295-.81a5.046 5.046 0 001.88-2.207c.186-.42.293-.87.37-1.324.113-.675.138-1.358.137-2.04-.002-3.8 0-7.595-.003-11.393zm-6.423 3.99v5.712c0 .417-.058.827-.244 1.206-.29.59-.76.962-1.388 1.14-.35.1-.706.157-1.07.173-.95.045-1.773-.6-1.943-1.536a1.88 1.88 0 011.038-2.022c.323-.16.67-.25 1.018-.324.378-.082.758-.153 1.134-.24.274-.063.457-.23.51-.516a.904.904 0 00.02-.193c0-1.815 0-3.63-.002-5.443a.725.725 0 00-.026-.185c-.04-.15-.15-.243-.304-.234-.16.01-.318.035-.475.066-.76.15-1.52.303-2.28.456l-2.325.47-1.374.278c-.016.003-.032.01-.048.013-.277.077-.377.203-.39.49-.002.042 0 .086 0 .13-.002 2.602 0 5.204-.003 7.805 0 .42-.047.836-.215 1.227-.278.64-.77 1.04-1.434 1.233-.35.1-.71.16-1.075.172-.96.036-1.755-.6-1.92-1.544-.14-.812.23-1.685 1.154-2.075.357-.15.73-.232 1.108-.31.287-.06.575-.116.86-.177.383-.083.583-.323.6-.714v-.15c0-2.96 0-5.922.002-8.882 0-.123.013-.25.042-.37.07-.285.273-.448.546-.518.255-.066.515-.112.774-.165.733-.15 1.466-.296 2.2-.444l2.27-.46c.67-.134 1.34-.27 2.01-.403.22-.043.442-.088.663-.106.31-.025.523.17.554.482.008.073.012.148.012.223.002 1.91.002 3.822 0 5.732z"/></svg></a>
+          <a class="icon-btn" href="https://www.youtube.com/@martinchococo/videos" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#FF0000" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span class="label">© <span id="year">2026</span> Martín Laportilla</span>
+  </div>
+</footer>
+
+<script>
+// Instagram de cada artista: añade aquí "Nombre exacto": "https://www.instagram.com/usuario/"
+window.IG = {
+  "Saulo Fernandes": "https://www.instagram.com/saulofernandes/",
+  "Guillermo Calliero": "https://www.instagram.com/guillermocalliero/",
+  "Carolina Merlo": "https://www.instagram.com/caromerlomusica/",
+  "Cirilo Fernández": "https://www.instagram.com/chibi_fernandez/",
+  "Claudia Bardagí": "https://www.instagram.com/claudiabardagi/",
+  "Manuel Contrera": "https://www.instagram.com/manucontrera/",
+  "Indee": "https://www.instagram.com/indeeofficial/",
+  "Jurandir Da Silva": "https://www.instagram.com/jurandirds6/"
+};
+(function(){
+  document.querySelectorAll('.projects h3').forEach(function(h){
+    var url = window.IG[h.textContent.trim()];
+    if (url) h.innerHTML = '<a class="artist" href="/' + url + '" target="_blank" rel="noopener">' + h.innerHTML + '</a>';
+  });
+})();
+</script>
+<script>
+(function(){
+  var DICT = {"es": {"mus_listen": "Audio", "mus_videos": "Vídeos", "srv_l_tag": "Presencial · Online", "srv_r_tag": "A distancia · Estudio", "nav_proj": "Proyectos", "nav_live": "Conciertos", "nav_music": "Música", "nav_video": "Música", "nav_gear": "Equipo", "nav_contact": "Contacto", "bassist": "Bajista", "tagline": "Bajista profesional", "booking": "Contratación", "about": "Sobre mí", "portrait": "Retrato vertical", "bio0": "Bajista argentino afincado en España desde 1999. Su lenguaje une jazz, soul, pop, música brasileña y ritmos latinos, con un sonido marcado por la riqueza rítmica, la precisión y la sensibilidad.", "bio1": "Ha tocado con artistas como Saulo Fernandes, Margareth Menezes, Paula Lima, Jair Oliveira, Gabriel Grossi, Aca Seca Trío y Nella Rojas, y ha grabado junto a Paquito D'Rivera, Bobby Shew, Luis Salinas y Perico Sambeat, entre otros.", "bio2": "En la escena española ha compartido escenario con Rita Payés, Marco Mezquida, Juan Gómez «Chicuelo», José Reinoso, Albert Bover, Ernesto Aurignac y Raynald Colom, por mencionar solo algunos. Hoy forma parte de varios proyectos en Barcelona, con los que actúa en festivales y clubes de todo el mundo.", "bio3": "Es artista oficial de D'Addario, referente mundial en cuerdas.", "bands": "Bandas y artistas", "upcoming": "Próximas fechas", "nodates": "No hay fechas anunciadas ahora mismo. Para contratación, escríbeme.", "latest": "Último lanzamiento", "moreig": "Ver más en Instagram ↗", "bass": "Bajo", "bass5": "Bajo 5 cuerdas", "strings": "Cuerdas", "official": "Artista oficial", "press": "Contratación y prensa", "copy": "Copiar email", "social": "Redes y música", "copied": "Copiado", "with": "con", "tickets": "Entradas", "months": ["Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sep", "Oct", "Nov", "Dic"], "proj_saulo": "Artista brasileño", "proj_saulo_tour": "Gira Europa 2019–{Y} · Australia 2024", "proj_cirilo_tour": "Gira España 2026", "proj_merlo": "Grabación de disco · Gira 2026", "proj_saulo_style": "Axé Music · Brasil · Pop", "tour2026": "Gira 2026", "proj_calliero_style": "Jazz · Latin · Brasil", "proj_calliero_tour": "Gira España 2007–{Y} · Argentina 2007, 2009 y 2018", "proj_bardagi_tour": "Gira España 2018–{Y}", "bass_upright": "Bajo · sonido contrabajo", "proj_contrera_tour": "Gira España 2024–{Y}", "bio_jaco": "En 2026 estrenó Portrait of Jaco, su proyecto propio dedicado a la música de Jaco Pastorius, junto a Lluc Casares, Antonio Mazzei, David Xirgu y Juan Berbín.", "listen": "Escucha y sigue", "upcoming_title": "Próximos conciertos", "proj_indee_tour": "Gira España 2021–{Y}", "nav_photos": "Fotos", "gear_basses": "Bajos", "gear_other": "Sonido y cuerdas", "proj_jurandir_style": "Jazz · Brasil", "proj_jurandir_tour": "Grabación de disco · Gira España 2013–{Y}", "nav_services": "Servicios", "srv_title": "Clases y grabaciones", "srv_lessons": "Clases de bajo", "srv_lessons_txt": "Clases de bajo eléctrico para todos los niveles, presenciales en Barcelona u online.", "srv_l1": "Técnica, groove y sonido", "srv_l2": "Lectura y armonía aplicada al bajo", "srv_l3": "Jazz, música brasileña, latin y pop", "srv_rec": "Grabación a distancia", "srv_rec_txt": "Grabo líneas de bajo para tus canciones, en estudio o a distancia, para producciones de cualquier país.", "srv_r1": "Bajo de 4 y 5 cuerdas y sonido de contrabajo", "srv_r2": "Pistas limpias, listas para mezclar", "srv_r3": "Envíame la canción y te paso presupuesto", "srv_cta": "Pedir información", "ig_title": "Sígueme en Instagram", "ig_txt": "Conciertos, ensayos y vídeos tocando, día a día.", "ig_btn": "Seguir", "srv_price_l": "30 € / clase", "srv_price_r": "80 € / canción", "srv_more": "Más información →"}, "en": {"mus_listen": "Audio", "mus_videos": "Videos", "srv_l_tag": "In person · Online", "srv_r_tag": "Remote · Studio", "nav_proj": "Projects", "nav_live": "Concerts", "nav_music": "Music", "nav_video": "Music", "nav_gear": "Gear", "nav_contact": "Contact", "bassist": "Bassist", "tagline": "Professional bass player", "booking": "Booking", "about": "About", "portrait": "Portrait", "bio0": "Argentine bassist based in Spain since 1999. His playing blends jazz, soul, pop, Brazilian music and Latin rhythms, with a sound defined by rhythmic depth, precision and sensitivity.", "bio1": "He has played with artists such as Saulo Fernandes, Margareth Menezes, Paula Lima, Jair Oliveira, Gabriel Grossi, Aca Seca Trío and Nella Rojas, and has recorded with Paquito D'Rivera, Bobby Shew, Luis Salinas and Perico Sambeat, among others.", "bio2": "On the Spanish scene he has shared the stage with Rita Payés, Marco Mezquida, Juan Gómez “Chicuelo”, José Reinoso, Albert Bover, Ernesto Aurignac and Raynald Colom, to name just a few. Today he is part of several Barcelona-based projects that take him to festivals and clubs around the world.", "bio3": "He is an official artist of D'Addario, the world's leading string maker.", "bands": "Bands & artists", "upcoming": "Upcoming dates", "nodates": "No dates announced right now. For bookings, get in touch.", "latest": "Latest release", "moreig": "See more on Instagram ↗", "bass": "Bass", "bass5": "5-string bass", "strings": "Strings", "official": "Official artist", "press": "Booking & press", "copy": "Copy email", "social": "Social & music", "copied": "Copied", "with": "with", "tickets": "Tickets", "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], "proj_saulo": "Brazilian artist", "proj_saulo_tour": "European tour 2019–{Y} · Australia 2024", "proj_cirilo_tour": "Spain tour 2026", "proj_merlo": "Album recording · Tour 2026", "proj_saulo_style": "Axé Music · Brazil · Pop", "tour2026": "Tour 2026", "proj_calliero_style": "Jazz · Latin · Brazil", "proj_calliero_tour": "Spain tour 2007–{Y} · Argentina 2007, 2009 & 2018", "proj_bardagi_tour": "Spain tour 2018–{Y}", "bass_upright": "Bass · upright sound", "proj_contrera_tour": "Spain tour 2024–{Y}", "bio_jaco": "In 2026 he launched Portrait of Jaco, his own project devoted to the music of Jaco Pastorius, alongside Lluc Casares, Antonio Mazzei, David Xirgu and Juan Berbín.", "listen": "Listen & follow", "upcoming_title": "Upcoming concerts", "proj_indee_tour": "Spain tour 2021–{Y}", "nav_photos": "Photos", "gear_basses": "Basses", "gear_other": "Sound & strings", "proj_jurandir_style": "Jazz · Brazil", "proj_jurandir_tour": "Album recording · Spain tour 2013–{Y}", "nav_services": "Services", "srv_title": "Lessons & recordings", "srv_lessons": "Bass lessons", "srv_lessons_txt": "Electric bass lessons for all levels, in person in Barcelona or online.", "srv_l1": "Technique, groove and tone", "srv_l2": "Reading and harmony for bass", "srv_l3": "Jazz, Brazilian music, Latin and pop", "srv_rec": "Remote recording", "srv_rec_txt": "I record bass lines for your songs, in the studio or remotely, for productions anywhere in the world.", "srv_r1": "4- and 5-string bass and upright sound", "srv_r2": "Clean tracks, ready to mix", "srv_r3": "Send me the song and I’ll send you a quote", "srv_cta": "Get in touch", "ig_title": "Follow me on Instagram", "ig_txt": "Concerts, rehearsals and playing videos, day by day.", "ig_btn": "Follow", "srv_price_l": "€30 / lesson", "srv_price_r": "€80 / song", "srv_more": "More info →"}, "ca": {"mus_listen": "Àudio", "mus_videos": "Vídeos", "srv_l_tag": "Presencial · En línia", "srv_r_tag": "A distància · Estudi", "nav_proj": "Projectes", "nav_live": "Concerts", "nav_music": "Música", "nav_video": "Música", "nav_gear": "Equip", "nav_contact": "Contacte", "bassist": "Baixista", "tagline": "Baixista professional", "booking": "Contractació", "about": "Sobre mi", "portrait": "Retrat vertical", "bio0": "Baixista argentí establert a Espanya des del 1999. El seu llenguatge uneix jazz, soul, pop, música brasilera i ritmes llatins, amb un so marcat per la riquesa rítmica, la precisió i la sensibilitat.", "bio1": "Ha tocat amb artistes com Saulo Fernandes, Margareth Menezes, Paula Lima, Jair Oliveira, Gabriel Grossi, Aca Seca Trío i Nella Rojas, i ha enregistrat amb Paquito D'Rivera, Bobby Shew, Luis Salinas i Perico Sambeat, entre d'altres.", "bio2": "A l'escena espanyola ha compartit escenari amb Rita Payés, Marco Mezquida, Juan Gómez «Chicuelo», José Reinoso, Albert Bover, Ernesto Aurignac i Raynald Colom, per citar-ne només alguns. Avui forma part de diversos projectes a Barcelona, amb els quals actua en festivals i clubs d'arreu del món.", "bio3": "És artista oficial de D'Addario, referent mundial en cordes.", "bands": "Bandes i artistes", "upcoming": "Properes dates", "nodates": "Ara mateix no hi ha dates anunciades. Per a contractació, escriu-me.", "latest": "Últim llançament", "moreig": "Més a Instagram ↗", "bass": "Baix", "bass5": "Baix de 5 cordes", "strings": "Cordes", "official": "Artista oficial", "press": "Contractació i premsa", "copy": "Copia l'email", "social": "Xarxes i música", "copied": "Copiat", "with": "amb", "tickets": "Entrades", "months": ["Gen", "Feb", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Oct", "Nov", "Des"], "proj_saulo": "Artista brasiler", "proj_saulo_tour": "Gira europea 2019–{Y} · Austràlia 2024", "proj_cirilo_tour": "Gira per Espanya 2026", "proj_merlo": "Enregistrament de disc · Gira 2026", "proj_saulo_style": "Axé Music · Brasil · Pop", "tour2026": "Gira 2026", "proj_calliero_style": "Jazz · Latin · Brasil", "proj_calliero_tour": "Gira per Espanya 2007–{Y} · Argentina 2007, 2009 i 2018", "proj_bardagi_tour": "Gira per Espanya 2018–{Y}", "bass_upright": "Baix · so de contrabaix", "proj_contrera_tour": "Gira per Espanya 2024–{Y}", "bio_jaco": "El 2026 va estrenar Portrait of Jaco, el seu projecte propi dedicat a la música de Jaco Pastorius, al costat de Lluc Casares, Antonio Mazzei, David Xirgu i Juan Berbín.", "listen": "Escolta i segueix", "upcoming_title": "Propers concerts", "proj_indee_tour": "Gira per Espanya 2021–{Y}", "nav_photos": "Fotos", "gear_basses": "Baixos", "gear_other": "So i cordes", "proj_jurandir_style": "Jazz · Brasil", "proj_jurandir_tour": "Enregistrament de disc · Gira per Espanya 2013–{Y}", "nav_services": "Serveis", "srv_title": "Classes i enregistraments", "srv_lessons": "Classes de baix", "srv_lessons_txt": "Classes de baix elèctric per a tots els nivells, presencials a Barcelona o en línia.", "srv_l1": "Tècnica, groove i so", "srv_l2": "Lectura i harmonia aplicada al baix", "srv_l3": "Jazz, música brasilera, latin i pop", "srv_rec": "Enregistrament a distància", "srv_rec_txt": "Enregistro línies de baix per a les teves cançons, a l’estudi o a distància, per a produccions de qualsevol país.", "srv_r1": "Baix de 4 i 5 cordes i so de contrabaix", "srv_r2": "Pistes netes, a punt per mesclar", "srv_r3": "Envia’m la cançó i et passo pressupost", "srv_cta": "Demanar informació", "ig_title": "Segueix-me a Instagram", "ig_txt": "Concerts, assajos i vídeos tocant, dia a dia.", "ig_btn": "Segueix", "srv_price_l": "30 € / classe", "srv_price_r": "80 € / cançó", "srv_more": "Més informació →"}, "pt": {"mus_listen": "Áudio", "mus_videos": "Vídeos", "srv_l_tag": "Presencial · Online", "srv_r_tag": "A distância · Estúdio", "nav_proj": "Projetos", "nav_live": "Shows", "nav_music": "Música", "nav_video": "Música", "nav_gear": "Equipamento", "nav_contact": "Contato", "bassist": "Baixista", "tagline": "Baixista profissional", "booking": "Contratação", "about": "Sobre mim", "portrait": "Retrato vertical", "bio0": "Baixista argentino radicado na Espanha desde 1999. Sua linguagem une jazz, soul, pop, música brasileira e ritmos latinos, com um som marcado pela riqueza rítmica, pela precisão e pela sensibilidade.", "bio1": "Tocou com artistas como Saulo Fernandes, Margareth Menezes, Paula Lima, Jair Oliveira, Gabriel Grossi, Aca Seca Trío e Nella Rojas, e gravou com Paquito D'Rivera, Bobby Shew, Luis Salinas e Perico Sambeat, entre outros.", "bio2": "Na cena espanhola, dividiu o palco com Rita Payés, Marco Mezquida, Juan Gómez “Chicuelo”, José Reinoso, Albert Bover, Ernesto Aurignac e Raynald Colom, para citar apenas alguns. Hoje integra vários projetos em Barcelona, com os quais se apresenta em festivais e clubes do mundo todo.", "bio3": "É artista oficial da D'Addario, referência mundial em cordas.", "bands": "Bandas e artistas", "upcoming": "Próximas datas", "nodates": "Não há datas anunciadas no momento. Para contratação, entre em contato.", "latest": "Último lançamento", "moreig": "Veja mais no Instagram ↗", "bass": "Baixo", "bass5": "Baixo de 5 cordas", "strings": "Cordas", "official": "Artista oficial", "press": "Contratação e imprensa", "copy": "Copiar e-mail", "social": "Redes e música", "copied": "Copiado", "with": "com", "tickets": "Ingressos", "months": ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out", "Nov", "Dez"], "proj_saulo": "Artista brasileiro", "proj_saulo_tour": "Turnê europeia 2019–{Y} · Austrália 2024", "proj_cirilo_tour": "Turnê pela Espanha 2026", "proj_merlo": "Gravação de disco · Turnê 2026", "proj_saulo_style": "Axé Music · Brasil · Pop", "tour2026": "Turnê 2026", "proj_calliero_style": "Jazz · Latin · Brasil", "proj_calliero_tour": "Turnê pela Espanha 2007–{Y} · Argentina 2007, 2009 e 2018", "proj_bardagi_tour": "Turnê pela Espanha 2018–{Y}", "bass_upright": "Baixo · som de contrabaixo", "proj_contrera_tour": "Turnê pela Espanha 2024–{Y}", "bio_jaco": "Em 2026 estreou Portrait of Jaco, seu projeto próprio dedicado à música de Jaco Pastorius, ao lado de Lluc Casares, Antonio Mazzei, David Xirgu e Juan Berbín.", "listen": "Ouça e siga", "upcoming_title": "Próximos shows", "proj_indee_tour": "Turnê pela Espanha 2021–{Y}", "nav_photos": "Fotos", "gear_basses": "Baixos", "gear_other": "Som e cordas", "proj_jurandir_style": "Jazz · Brasil", "proj_jurandir_tour": "Gravação de disco · Turnê pela Espanha 2013–{Y}", "nav_services": "Serviços", "srv_title": "Aulas e gravações", "srv_lessons": "Aulas de baixo", "srv_lessons_txt": "Aulas de baixo elétrico para todos os níveis, presenciais em Barcelona ou online.", "srv_l1": "Técnica, groove e timbre", "srv_l2": "Leitura e harmonia aplicada ao baixo", "srv_l3": "Jazz, música brasileira, latin e pop", "srv_rec": "Gravação remota", "srv_rec_txt": "Gravo linhas de baixo para as suas músicas, em estúdio ou a distância, para produções de qualquer país.", "srv_r1": "Baixo de 4 e 5 cordas e som de contrabaixo", "srv_r2": "Faixas limpas, prontas para mixar", "srv_r3": "Envie a música e eu mando um orçamento", "srv_cta": "Pedir informação", "ig_title": "Siga-me no Instagram", "ig_txt": "Shows, ensaios e vídeos tocando, no dia a dia.", "ig_btn": "Seguir", "srv_price_l": "30 € / aula", "srv_price_r": "80 € / música", "srv_more": "Mais informações →"}};
+  var LANGS = ['es','en','ca','pt'];
+  function pick(){
+    try { var saved = localStorage.getItem('lang'); if (LANGS.indexOf(saved) >= 0) return saved; } catch(e) {}
+    var prefs = navigator.languages || [navigator.language || 'es'];
+    for (var i = 0; i < prefs.length; i++) { var c = String(prefs[i]).slice(0,2).toLowerCase(); if (LANGS.indexOf(c) >= 0) return c; }
+    return 'en';
+  }
+  window.i18n = { lang: 'en', t: function(k){ return (DICT[window.i18n.lang] || DICT.es)[k]; } };
+  function apply(){
+    var l = window.i18n.lang;
+    document.documentElement.lang = l;
+    document.querySelectorAll('[data-i18n]').forEach(function(el){ var v = DICT[l][el.dataset.i18n]; if (v) el.textContent = v.replace(/\{Y\}/g, new Date().getFullYear()); });
+    document.querySelectorAll('.lang button').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.lang === l ? 'true' : 'false'); });
+    document.dispatchEvent(new Event('langchange'));
+  }
+  window.i18n.set = function(l){ window.i18n.lang = l; try { localStorage.setItem('lang', l); } catch(e) {} apply(); };
+  document.querySelectorAll('.lang button').forEach(function(b){ b.addEventListener('click', function(){ var l = b.dataset.lang; if (l === 'en') return; try { localStorage.setItem('lang', l); } catch(e) {} location.href = '/'; }); });
+  apply();
+  // Textos editables en /editar/textos-portada-servicios.txt
+  function parseTxt(t){ var out = {}, k = null; t.replace(/^﻿/, '').split(/\r?\n/).forEach(function(line){ if (/^\s*#/.test(line)) return; var m = line.match(/^\s*\[([^\]]+)\]\s*$/); if (m) { k = m[1].trim(); out[k] = out[k] || {}; return; } m = line.match(/^\s*(es|en|ca|pt)\s*:\s?(.*)$/i); if (k && m && m[2].trim()) out[k][m[1].toLowerCase()] = m[2].trim(); }); return out; }
+  if (location.protocol.indexOf('http') === 0) fetch('/editar/textos-portada-servicios.txt', {cache: 'no-store'}).then(function(r){ return r.ok ? r.text() : Promise.reject(); }).then(function(t){ var x = parseTxt(t); Object.keys(x).forEach(function(k){ Object.keys(x[k]).forEach(function(l){ if (DICT[l]) DICT[l][k] = x[k][l]; }); }); apply(); }).catch(function(){});
+  (function(){
+    var root = document.documentElement, bar = document.querySelector('.bar'), h1 = document.querySelector('.hero h1'),
+        hero = document.querySelector('.hero'), tick = false;
+    if (!bar || !h1) return;
+    root.classList.add('js');
+    var links = [].slice.call(bar.querySelectorAll('ul a[href^="#"]')).map(function(a){
+      return {a: a, sec: document.querySelector(a.getAttribute('href'))};
+    }).filter(function(l){ return l.sec; });
+    function check(){
+      tick = false;
+      var y = window.pageYOffset || 0, H = bar.offsetHeight;
+      bar.classList.toggle('scrolled', h1.getBoundingClientRect().bottom < H + 8);
+      var max = document.documentElement.scrollHeight - window.innerHeight;
+      bar.style.setProperty('--p', max > 0 ? Math.min(1, y / max).toFixed(4) : 0);
+      if (hero) root.style.setProperty('--hs', Math.min(1, Math.max(0, y / (hero.offsetHeight * .7))).toFixed(3));
+      var cur = null;
+      links.forEach(function(l){ if (l.sec.getBoundingClientRect().top <= H + window.innerHeight * .3) cur = l; });
+      links.forEach(function(l){ l.a.classList.toggle('on', l === cur); });
+    }
+    window.addEventListener('scroll', function(){ if (!tick) { tick = true; requestAnimationFrame(check); } }, {passive: true});
+    window.addEventListener('resize', check);
+    check();
+    // aparición suave de secciones al hacer scroll
+    var stag = '.shows,.projects,.services,.gallery,.gear,.contacts';
+    var items = [].slice.call(document.querySelectorAll('section .wrap > *')).filter(function(el){ return el.id !== 'ig-posts' && el.tagName !== 'SCRIPT' && !el.hidden; });
+    if (!('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {threshold: .1, rootMargin: '0px 0px -6% 0px'});
+    items.forEach(function(el){
+      el.classList.add(el.matches(stag) ? 'rv-stag' : 'rv');
+      io.observe(el);
+    });
+  })();
+  var y = document.getElementById('year'); if (y) y.textContent = new Date().getFullYear();
+  // El inglés es una página propia (/en/), con su propio título y texto para buscadores
+  var en = document.querySelector('.lang button[data-lang="en"]');
+  if (en) en.addEventListener('click', function(e){ e.stopImmediatePropagation(); try { localStorage.setItem('lang', 'en'); } catch(x) {} location.href = '/en/'; }, true);
+})();
+</script>
+<script>
+(function(){
+  var t = function(k){ return window.i18n ? window.i18n.t(k) : ''; }, last = [];
+  var list = document.getElementById('shows'), empty = document.getElementById('shows-empty');
+  function esc(s){ return String(s || '').replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function render(data){
+    last = data || [];
+    var hoy = new Date(); hoy.setHours(0,0,0,0);
+    var proximos = (data || []).filter(function(c){ var d = new Date(c.fecha + 'T00:00:00'); return !isNaN(d) && d >= hoy; })
+      .sort(function(a,b){ return a.fecha < b.fecha ? -1 : 1; });
+    var yPrev = '';
+    list.innerHTML = proximos.map(function(c){
+      var p = c.fecha.split('-');
+      var yRow = p[0] !== yPrev ? '<li class="yr"><span>' + p[0] + '</span></li>' : ''; yPrev = p[0];
+      var artista = c.con || c.lugar;
+      var ig = window.IG && window.IG[artista];
+      var sala = c.con ? c.lugar : '';
+      var names = c.musicos ? c.musicos.split(/\s*;\s*/).filter(Boolean) : [];
+      var crew = names.length ? '<ul class="crew-list" aria-label="' + esc(t('with')) + '">' + names.map(function(n){ return '<li>' + esc(n) + '</li>'; }).join('') + '</ul>' : '';
+      var boton = c.entradas ? '<a class="btn small" href="/' + esc(c.entradas) + '" target="_blank" rel="noopener">' + t('tickets') + '</a>' : '';
+      return yRow + '<li><div class="date"><b>' + p[2] + '</b><span class="label">' + t('months')[+p[1] - 1] + '</span></div>' +
+        '<div class="where"><h3>' + (ig ? '<a class="artist" href="/' + esc(ig) + '" target="_blank" rel="noopener">' + esc(artista) + '</a>' : esc(artista)) + '</h3>' + crew + '</div><div class="venue">' + esc(sala) + '</div><div class="city">' + esc(c.ciudad) + '</div>' + (boton || '<span class="nob"></span>') + '</li>';
+    }).join('');
+    empty.hidden = proximos.length > 0;
+    list.classList.toggle('has-btn', proximos.some(function(c){ return !!c.entradas; }));
+  }
+  var inline = [];
+  try { inline = JSON.parse(document.getElementById('shows-data').textContent); } catch(e) {}
+  render(inline);
+  document.addEventListener('langchange', function(){ render(last); });
+  // Enlace CSV publicado de Google Sheets (Archivo > Compartir > Publicar en la Web > .csv)
+  var SHEET_CSV = '';
+  function parseCSV(t){
+    t = t.replace(/^\uFEFF/, '');
+    var first = t.split(/\r?\n/)[0], sep = (first.split(';').length > first.split(',').length) ? ';' : ',';
+    var rows = [], row = [], cell = '', q = false;
+    for (var i = 0; i < t.length; i++) {
+      var ch = t[i];
+      if (q) { if (ch === '"' && t[i+1] === '"') { cell += '"'; i++; } else if (ch === '"') q = false; else cell += ch; }
+      else if (ch === '"') q = true;
+      else if (ch === sep) { row.push(cell); cell = ''; }
+      else if (ch === '\n' || ch === '\r') { if (ch === '\r' && t[i+1] === '\n') i++; row.push(cell); rows.push(row); row = []; cell = ''; }
+      else cell += ch;
+    }
+    if (cell || row.length) { row.push(cell); rows.push(row); }
+    return rows;
+  }
+  function fecha(v){
+    v = (v || '').trim();
+    var m = v.match(/^(\d{1,2})[\/.-](\d{1,2})[\/.-](\d{2,4})$/);
+    if (m) { var y = m[3].length === 2 ? '20' + m[3] : m[3]; return y + '-' + ('0'+m[2]).slice(-2) + '-' + ('0'+m[1]).slice(-2); }
+    return /^\d{4}-\d{2}-\d{2}$/.test(v) ? v : '';
+  }
+  function fromSheet(t){
+    var rows = parseCSV(t).filter(function(r){ return r.some(function(c){ return c.trim(); }); });
+    var head = rows.shift().map(function(h){ return h.trim().toLowerCase(); });
+    var col = function(r, name){ var i = head.indexOf(name); return i < 0 ? '' : (r[i] || '').trim(); };
+    return rows.map(function(r){
+      var im = head.indexOf('musicos'), ie = head.indexOf('entradas'), url = '', names = [];
+      if (ie >= 0 && ie < im) url = (r[ie] || '').trim();
+      // los músicos pueden ir separados por comas (ocupan varias celdas) o por «;»; la última celda es el enlace si empieza por http
+      var tail = im < 0 ? [] : r.slice(im).map(function(x){ return (x || '').trim(); });
+      if (ie > im && tail.length && /^https?:\/\//i.test(tail[tail.length - 1])) url = tail.pop();
+      tail.forEach(function(x){ x.split(/\s*[;,]\s*/).forEach(function(n){ if (n) names.push(n); }); });
+      return { fecha: fecha(col(r,'fecha')), lugar: col(r,'sala'), ciudad: col(r,'ciudad'), con: col(r,'con'), entradas: url, musicos: names.join('; ') };
+    })
+      .filter(function(c){ return c.fecha; });
+  }
+  if (location.protocol.indexOf('http') === 0) {
+    var json = function(){ return fetch('/editar/conciertos.json', {cache: 'no-store'}).then(function(r){ return r.ok ? r.json() : Promise.reject(); }); };
+    // hoja.txt contiene el enlace CSV de Google Sheets; si está vacío se usa conciertos.json
+    fetch('/editar/hoja.txt', {cache: 'no-store'}).then(function(r){ return r.ok ? r.text() : ''; }).catch(function(){ return ''; })
+      .then(function(t){
+        var url = (SHEET_CSV || (t.match(/https:\/\/docs\.google\.com\/\S+/) || [''])[0]).trim();
+        if (url) return fetch(url, {cache: 'no-store'}).then(function(r){ return r.ok ? r.text() : Promise.reject(); }).then(fromSheet);
+        // conciertos.csv exportado de Numbers o Excel; si no existe, conciertos.json
+        return fetch('/editar/conciertos.csv', {cache: 'no-store'}).then(function(r){ return r.ok ? r.text() : Promise.reject(); }).then(fromSheet).catch(json);
+      })
+      .then(render).catch(function(){});
+  }
+})();
+(function(){
+  var btn = document.getElementById('copy-mail'), el = document.getElementById('mail');
+  btn.addEventListener('click', function(){
+    var done = function(){ btn.textContent = window.i18n.t('copied'); setTimeout(function(){ btn.textContent = window.i18n.t('copy'); }, 1600); };
+    var fallback = function(){ var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); };
+    try { navigator.clipboard.writeText(el.textContent.trim()).then(done, fallback); } catch(e){ fallback(); }
+  });
+})();
+</script>
+<script>
+(function(){
+  document.addEventListener('click', function(e){
+    var card = e.target.closest && e.target.closest('.video[data-yt]');
+    if (!card) return;
+    e.preventDefault();
+    if (card.classList.contains('playing')) return;
+    var id = card.dataset.yt, thumb = card.querySelector('.thumb');
+    var fr = document.createElement('iframe');
+    fr.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1';
+    fr.title = card.querySelector('h3').textContent;
+    fr.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    fr.allowFullscreen = true;
+    thumb.innerHTML = ''; thumb.style.backgroundImage = 'none'; thumb.appendChild(fr);
+    card.classList.add('playing');
+  });
+})();
+</script>
+
+<script>
+(function(){
+  var links = [];
+  function getLinks(){ links = Array.prototype.slice.call(document.querySelectorAll('.gallery .ph')); }
+  var lb = document.getElementById('lb'), img = lb.querySelector('img'), cur = 0, x0 = null;
+  function show(i){ cur = (i + links.length) % links.length; img.src = links[cur].getAttribute('href'); img.alt = links[cur].querySelector('img').alt; }
+  function open(i){ show(i); lb.hidden = false; document.body.style.overflow = 'hidden'; }
+  function close(){ lb.hidden = true; document.body.style.overflow = ''; }
+  document.addEventListener('click', function(e){ var a = e.target.closest && e.target.closest('.gallery .ph'); if (!a) return; e.preventDefault(); getLinks(); open(links.indexOf(a)); });
+  lb.querySelector('.lb-close').addEventListener('click', close);
+  lb.querySelector('.lb-prev').addEventListener('click', function(e){ e.stopPropagation(); show(cur - 1); });
+  lb.querySelector('.lb-next').addEventListener('click', function(e){ e.stopPropagation(); show(cur + 1); });
+  lb.addEventListener('click', function(e){ if (e.target === lb) close(); });
+  document.addEventListener('keydown', function(e){ if (lb.hidden) return; if (e.key === 'Escape') close(); if (e.key === 'ArrowLeft') show(cur - 1); if (e.key === 'ArrowRight') show(cur + 1); });
+  lb.addEventListener('touchstart', function(e){ x0 = e.touches[0].clientX; }, {passive: true});
+  lb.addEventListener('touchend', function(e){ if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) show(cur + (dx < 0 ? 1 : -1)); x0 = null; });
+})();
+</script>
+
+<script>
+(function(){
+  // En móvil, abrir redes en su app: los enlaces https de estas webs son "universal links"
+  // y el sistema los abre en la app instalada; se quita target=_blank para no forzar el navegador.
+  if (!window.matchMedia || !matchMedia('(pointer: coarse)').matches) return;
+  var hosts = /(^|\.)(instagram\.com|spotify\.com|youtube\.com|youtu\.be|music\.apple\.com)$/;
+  function fix(root){
+    root.querySelectorAll('a[href^="https://"]').forEach(function(a){
+      try { if (hosts.test(new URL(a.href).hostname)) a.removeAttribute('target'); } catch(e) {}
+    });
+  }
+  fix(document);
+  document.addEventListener('langchange', function(){ fix(document); });
+  new MutationObserver(function(){ fix(document); }).observe(document.getElementById('shows') || document.body, {childList: true, subtree: true});
+})();
+</script>
+
+<script>
+(function(){
+  var tabs = document.querySelectorAll('.player-tabs button'), cur = 'spotify';
+  function sel(p){
+    cur = p; var frames = document.querySelectorAll('.pl');
+    tabs.forEach(function(t){ t.setAttribute('aria-selected', t.dataset.p === p ? 'true' : 'false'); });
+    frames.forEach(function(f){ var on = f.dataset.p === p; if (on && f.dataset.src && !f.src) f.src = f.dataset.src; f.hidden = !on; });
+    try { localStorage.setItem('player', p); } catch(e) {}
+  }
+  tabs.forEach(function(t){ t.addEventListener('click', function(){ sel(t.dataset.p); }); });
+  try { var saved = localStorage.getItem('player'); if (saved === 'apple') sel('apple'); } catch(e) {}
+  window.reselPlayer = function(){ sel(cur); };
+})();
+</script>
+
+<script>
+(function(){
+  // La tarjeta de grabación lleva a la versión inglesa cuando la web está en inglés
+  function upd(){ var a = document.querySelector('a[href="/en/bass-recording/"], a[href="/en/bass-recording/"]'); if (!a) return; a.setAttribute('href', document.documentElement.lang === 'en' ? '/en/bass-recording/' : '/grabacion-de-bajo/'); }
+  document.addEventListener('langchange', upd); upd();
+})();
+</script>
+
+<!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "2aabeab1cc9e4a039cf20d11456ed9bd"}'></script><!-- End Cloudflare Web Analytics -->
+<script>
+// Proyectos: se cargan de proyectos.csv (si no existe, se queda la lista escrita en el HTML)
+(function(){
+  var list = document.querySelector('.projects');
+  if (!list || location.protocol.indexOf('http') !== 0) return;
+  var data = null;
+  function esc(v){ return String(v || '').replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function parse(t){
+    t = t.replace(/^﻿/, '');
+    var first = t.split(/\r?\n/)[0], sep = (first.split(';').length > first.split(',').length) ? ';' : ',';
+    var rows = [], row = [], cell = '', q = false;
+    for (var i = 0; i < t.length; i++) {
+      var ch = t[i];
+      if (q) { if (ch === '"' && t[i+1] === '"') { cell += '"'; i++; } else if (ch === '"') q = false; else cell += ch; }
+      else if (ch === '"') q = true;
+      else if (ch === sep) { row.push(cell); cell = ''; }
+      else if (ch === '\n' || ch === '\r') { if (ch === '\r' && t[i+1] === '\n') i++; row.push(cell); rows.push(row); row = []; cell = ''; }
+      else cell += ch;
+    }
+    if (cell || row.length) { row.push(cell); rows.push(row); }
+    var head = (rows.shift() || []).map(function(h){ return h.trim().toLowerCase(); });
+    return rows.map(function(r){ var o = {}; head.forEach(function(h, k){ o[h] = (r[k] || '').trim(); }); return o; })
+      .filter(function(o){ return o.nombre; });
+  }
+  function render(){
+    if (!data) return;
+    var l = (window.i18n && window.i18n.lang) || 'es', Y = new Date().getFullYear();
+    list.innerHTML = data.map(function(p){
+      var est = (l === 'en' && p.estilo_en) || p.estilo;
+      var gira = (p['gira_' + l] || p.gira || '').replace(/\{Y\}/g, Y);
+      var name = esc(p.nombre);
+      if (p.instagram) name = '<a class="artist" href="/' + esc(p.instagram) + '" target="_blank" rel="noopener">' + name + '</a>';
+      return '<li><div><h3>' + name + '</h3><p>' + esc(est) + '</p></div><span class="label">' + esc(gira) + '</span></li>';
+    }).join('');
+  }
+  fetch('/editar/proyectos.csv', {cache: 'no-store'}).then(function(r){ return r.ok ? r.text() : Promise.reject(); })
+    .then(function(t){
+      data = parse(t);
+      data.forEach(function(p){ if (p.instagram && window.IG) window.IG[p.nombre] = p.instagram; });
+      render();
+    }).catch(function(){});
+  document.addEventListener('langchange', render);
+})();
+</script>
+<script>
+// Vídeos, música, galería y equipo: se cargan de videos.csv, musica.csv, galeria.csv y equipo.csv.
+// Si un archivo no existe o no se puede leer, se queda lo que está escrito en el HTML.
+(function(){
+  if (location.protocol.indexOf('http') !== 0) return;
+  function esc(v){ return String(v == null ? '' : v).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function parse(t){
+    t = t.replace(/^﻿/, '');
+    var first = t.split(/\r?\n/)[0], sep = (first.split(';').length > first.split(',').length) ? ';' : ',';
+    var rows = [], row = [], cell = '', q = false;
+    for (var i = 0; i < t.length; i++) {
+      var ch = t[i];
+      if (q) { if (ch === '"' && t[i+1] === '"') { cell += '"'; i++; } else if (ch === '"') q = false; else cell += ch; }
+      else if (ch === '"') q = true;
+      else if (ch === sep) { row.push(cell); cell = ''; }
+      else if (ch === '\n' || ch === '\r') { if (ch === '\r' && t[i+1] === '\n') i++; row.push(cell); rows.push(row); row = []; cell = ''; }
+      else cell += ch;
+    }
+    if (cell || row.length) { row.push(cell); rows.push(row); }
+    var head = (rows.shift() || []).map(function(h){ return h.trim().toLowerCase(); });
+    return rows.map(function(r){ var o = {}; head.forEach(function(h, k){ o[h] = (r[k] || '').trim(); }); return o; });
+  }
+  function load(file, cb){
+    fetch(file, {cache: 'no-store'}).then(function(r){ return r.ok ? r.text() : Promise.reject(); })
+      .then(function(t){ var d = parse(t); if (d.length) cb(d); }).catch(function(){});
+  }
+  function ytId(u){ var m = String(u).match(/(?:v=|youtu\.be\/|shorts\/|embed\/)([A-Za-z0-9_-]{6,})/); return m ? m[1] : ''; }
+  function spId(u){ var m = String(u).match(/track\/([A-Za-z0-9]+)/); return m ? m[1] : ''; }
+  function apEmbed(u){ u = String(u).trim(); return u ? u.replace(/^https?:\/\/(embed\.)?music\.apple\.com\//, 'https://embed.music.apple.com/') : ''; }
+
+  // Vídeos
+  load('/editar/videos.csv', function(d){
+    var box = document.querySelector('#musica .videos'); if (!box) return;
+    var items = d.map(function(v){ return {id: ytId(v.youtube), t: v.titulo}; }).filter(function(v){ return v.id; });
+    var now = Array.prototype.map.call(box.querySelectorAll('.video'), function(a){ return a.dataset.yt + '|' + a.querySelector('h3').textContent; }).join('\n');
+    if (now === items.map(function(v){ return v.id + '|' + v.t; }).join('\n')) return;
+    box.innerHTML = items.map(function(v){
+      return '<a class="video" href="https://www.youtube.com/watch?v=' + v.id + '" target="_blank" rel="noopener" data-yt="' + v.id + '"><div class="thumb" style="background-image:url(\'https://i.ytimg.com/vi/' + v.id + '/hqdefault.jpg\'),linear-gradient(135deg,#d9cfbd,#c9bca6);background-size:cover;background-position:center"><i aria-hidden="true">▶</i></div><h3>' + esc(v.t) + '</h3></a>';
+    }).join('');
+  });
+
+  // Música (Spotify y Apple Music)
+  load('/editar/musica.csv', function(d){
+    var box = document.querySelector('#musica .tracks'); if (!box) return;
+    var items = d.map(function(m){ return {t: m.titulo, sp: spId(m.spotify), ap: apEmbed(m.apple)}; }).filter(function(m){ return m.sp || m.ap; });
+    var now = Array.prototype.map.call(box.querySelectorAll('.track'), function(tr){
+      var s = tr.querySelector('[data-p="spotify"]'), a = tr.querySelector('[data-p="apple"]');
+      return spId(s ? s.getAttribute('src') : '') + '|' + (a ? a.dataset.src : '');
+    }).join('\n');
+    if (now === items.map(function(m){ return m.sp + '|' + m.ap; }).join('\n')) return;
+    box.innerHTML = items.map(function(m){
+      var h = '<div class="track">';
+      if (m.sp) h += '<iframe class="pl" data-p="spotify" title="' + esc(m.t) + ' – Spotify" src="https://open.spotify.com/embed/track/' + m.sp + '?utm_source=generator" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>';
+      if (m.ap) h += '<iframe class="pl" data-p="apple" title="' + esc(m.t) + ' – Apple Music" data-src="/' + esc(m.ap) + '" height="175" frameborder="0" allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" hidden></iframe>';
+      return h + '</div>';
+    }).join('');
+    if (window.reselPlayer) window.reselPlayer();
+  });
+
+  // Galería (la primera foto es la destacada, a todo el ancho)
+  load('/editar/galeria.csv', function(d){
+    var box = document.querySelector('.gallery'); if (!box) return;
+    var items = d.filter(function(g){ return g.foto; });
+    var now = Array.prototype.map.call(box.querySelectorAll('.ph'), function(a){ var im = a.querySelector('img'); return a.getAttribute('href') + '|' + im.getAttribute('src') + '|' + im.alt; }).join('\n');
+    var want = items.map(function(g){ return '/img/galeria/' + g.foto + '|/img/galeria/' + (g.miniatura || g.foto) + '|' + (g.descripcion_en || g.descripcion); }).join('\n');
+    if (now === want) return;
+    box.innerHTML = items.map(function(g, i){
+      var feat = i === 0;
+      return '<a class="ph' + (feat ? ' feat' : '') + '" href="/img/galeria/' + esc(g.foto) + '"><img src="/img/galeria/' + esc(g.miniatura || g.foto) + '" alt="' + esc(g.descripcion_en || g.descripcion) + '" width="' + (feat ? 1600 : 900) + '" height="' + (feat ? 900 : 600) + '" loading="lazy"></a>';
+    }).join('');
+  });
+
+  // Equipo
+  load('/editar/equipo.csv', function(d){
+    var cols = document.querySelectorAll('#equipo .gear-col dl'); if (cols.length < 2) return;
+    var data = d.filter(function(g){ return g.modelo; });
+    function render(){
+      var l = (window.i18n && window.i18n.lang) || 'es';
+      ['bajos', 'sonido'].forEach(function(name, k){
+        cols[k].innerHTML = data.filter(function(g){ return (g.columna || '').toLowerCase().indexOf(name.slice(0, 3)) === 0; }).map(function(g){
+          var lab = g['etiqueta_' + l] || g.etiqueta;
+          var mod = esc(g.modelo).replace(/ (\S+)$/, '&nbsp;$1');
+          return '<div><dt class="label">' + esc(lab) + '</dt><dd>' + mod + '</dd></div>';
+        }).join('');
+      });
+    }
+    render();
+    document.addEventListener('langchange', render);
+  });
+})();
+</script>
+<script>
+// Biografía: se carga de bio.txt (un bloque por idioma: [es], [en], [ca], [pt]; párrafos separados por una línea en blanco)
+(function(){
+  var box = document.querySelector('#bio .bio > div');
+  if (!box || location.protocol.indexOf('http') !== 0) return;
+  var bio = null;
+  function esc(v){ return String(v).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function parse(t){
+    var out = {}, lang = null, buf = [];
+    function flush(){ if (lang) out[lang] = buf.join('\n').split(/\n\s*\n/).map(function(p){ return p.replace(/\s*\n\s*/g, ' ').trim(); }).filter(Boolean); buf = []; }
+    t.replace(/^﻿/, '').split(/\r?\n/).forEach(function(line){
+      var m = line.match(/^\s*\[([a-z]{2})\]\s*$/i);
+      if (m) { flush(); lang = m[1].toLowerCase(); return; }
+      if (/^\s*#/.test(line)) return;
+      buf.push(line);
+    });
+    flush();
+    return out;
+  }
+  function render(){
+    if (!bio) return;
+    var l = (window.i18n && window.i18n.lang) || 'es', ps = bio[l] || bio.es;
+    if (!ps || !ps.length) return;
+    box.innerHTML = ps.map(function(p, i){ return '<p' + (i === 0 ? ' class="lead"' : '') + '>' + esc(p) + '</p>'; }).join('');
+  }
+  fetch('/editar/bio.txt', {cache: 'no-store'}).then(function(r){ return r.ok ? r.text() : Promise.reject(); })
+    .then(function(t){ bio = parse(t); render(); }).catch(function(){});
+  document.addEventListener('langchange', render);
+})();
+</script>
+</body>
+</html>
