@@ -39,13 +39,14 @@ out = re.sub(r'(<(?P<tag>[a-z0-9]+)\b[^>]*\bdata-i18n="(?P<k>[^"]+)"[^>]*>)(?P<i
 assert not missing, missing
 
 # ---------- cabecera
-TITLE = 'Martín Laportilla · Professional bass player'
-DESC = ('Martín Laportilla, Argentine professional bass player based in Spain. Jazz, soul, pop, Brazilian music '
-        'and Latin rhythms. Live shows, studio sessions and remote bass recording.')
+TITLE = 'Martín Laportilla · Session & live bass player, remote recording'
+DESC = ('Session and live bass player based in Spain. Remote bass recording for productions worldwide, tours and '
+        'studio work. Jazz, Brazilian music, Latin, pop and soul.')
 SHORT = 'Argentine bass player based in Spain. Jazz, soul, pop, Brazilian music and Latin rhythms.'
 out = out.replace('<html lang="es">', '<html lang="en">', 1)
 out = rep(r'<title>.*?</title>', '<title>%s</title>' % TITLE, out)
 out = rep(r'<meta name="description" content="[^"]*">', '<meta name="description" content="%s">' % EA(DESC), out)
+out = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n', '', out)
 out = rep(r'<link rel="canonical" href="[^"]*">',
           '<link rel="canonical" href="https://martinlaportilla.com/en/">\n'
           '<link rel="alternate" hreflang="es" href="https://martinlaportilla.com/">\n'

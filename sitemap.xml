@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://martinlaportilla.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://martinlaportilla.com/en/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://martinlaportilla.com/prensa/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://martinlaportilla.com/en/press/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://martinlaportilla.com/clases-de-bajo/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://martinlaportilla.com/grabacion-de-bajo/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://martinlaportilla.com/en/bass-recording/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://martinlaportilla.com/</loc><lastmod>2026-12-13</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://martinlaportilla.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://martinlaportilla.com/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://martinlaportilla.com/"/></url>
+  <url><loc>https://martinlaportilla.com/en/</loc><lastmod>2026-12-13</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://martinlaportilla.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://martinlaportilla.com/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://martinlaportilla.com/"/></url>
+  <url><loc>https://martinlaportilla.com/prensa/</loc><lastmod>2026-12-13</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://martinlaportilla.com/prensa/"/><xhtml:link rel="alternate" hreflang="en" href="https://martinlaportilla.com/en/press/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://martinlaportilla.com/prensa/"/></url>
+  <url><loc>https://martinlaportilla.com/en/press/</loc><lastmod>2026-12-13</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://martinlaportilla.com/prensa/"/><xhtml:link rel="alternate" hreflang="en" href="https://martinlaportilla.com/en/press/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://martinlaportilla.com/prensa/"/></url>
+  <url><loc>https://martinlaportilla.com/grabacion-de-bajo/</loc><lastmod>2026-12-13</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://martinlaportilla.com/grabacion-de-bajo/"/><xhtml:link rel="alternate" hreflang="en" href="https://martinlaportilla.com/en/bass-recording/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://martinlaportilla.com/grabacion-de-bajo/"/></url>
+  <url><loc>https://martinlaportilla.com/en/bass-recording/</loc><lastmod>2026-12-13</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://martinlaportilla.com/grabacion-de-bajo/"/><xhtml:link rel="alternate" hreflang="en" href="https://martinlaportilla.com/en/bass-recording/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://martinlaportilla.com/grabacion-de-bajo/"/></url>
+  <url><loc>https://martinlaportilla.com/clases-de-bajo/</loc><lastmod>2026-12-13</lastmod></url>
 </urlset>
