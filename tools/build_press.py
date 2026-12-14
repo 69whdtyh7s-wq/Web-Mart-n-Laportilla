@@ -304,8 +304,8 @@ def build_page(lang):
     <a class="logo" href="{t['home']}" aria-label="Martín Laportilla, {t['home_label'].lower()}"><span class="logo-mono" aria-hidden="true">M<em>L</em></span><span class="logo-name" aria-hidden="true">Martín <em>Laportilla</em></span></a>
     <ul class="nav">
       <li><a href="{t['home']}">{E(t['home_label'])}</a></li>
-      <li><a href="#bio">{E(t['h_bio'])}</a></li>
       <li><a href="#musica">{E(t['h_music'])}</a></li>
+      <li><a href="#bio">{E(t['h_bio'])}</a></li>
       <li><a href="#fotos">{E(t['h_photos'])}</a></li>
       <li><a href="#contacto">{E(t['h_contact'])}</a></li>
     </ul>
@@ -332,6 +332,28 @@ def build_page(lang):
     </div>
     </div>
     <div class="facts">{facts}</div>
+  </div>
+</section>
+
+<section id="musica">
+  <div class="wrap">
+    <div class="sh"><h2>{E(t['h_music'])}</h2></div>
+    <div class="player">
+      <div class="player-tabs" role="tablist">
+        <button type="button" role="tab" data-p="spotify" aria-selected="true">Spotify</button>
+        <button type="button" role="tab" data-p="apple" aria-selected="false">Apple Music</button>
+      </div>
+      <div class="pk-players">
+{players}      </div>
+      <ul class="tracklist" aria-label="{EA(t['h_listen'])}">{tracks}</ul>
+    </div>
+  </div>
+</section>
+
+<section id="videos">
+  <div class="wrap">
+    <div class="sh"><h2>{E(t['h_watch'])}</h2></div>
+    <div class="videos">{videos}</div>
   </div>
 </section>
 
@@ -363,28 +385,6 @@ def build_page(lang):
 {proj_li(t)}
     </ul>
     <div class="jaco"><h3>{E(t['h_jaco'])}</h3><p>{E(t['jaco'])}</p></div>
-  </div>
-</section>
-
-<section id="musica">
-  <div class="wrap">
-    <div class="sh"><h2>{E(t['h_music'])}</h2></div>
-    <div class="player">
-      <div class="player-tabs" role="tablist">
-        <button type="button" role="tab" data-p="spotify" aria-selected="true">Spotify</button>
-        <button type="button" role="tab" data-p="apple" aria-selected="false">Apple Music</button>
-      </div>
-      <div class="pk-players">
-{players}      </div>
-      <ul class="tracklist" aria-label="{EA(t['h_listen'])}">{tracks}</ul>
-    </div>
-  </div>
-</section>
-
-<section id="videos">
-  <div class="wrap">
-    <div class="sh"><h2>{E(t['h_watch'])}</h2></div>
-    <div class="videos">{videos}</div>
   </div>
 </section>
 
