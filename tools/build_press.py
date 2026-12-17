@@ -230,8 +230,8 @@ def build_page(lang):
     cred = ''.join('<div><h3 class="label">%s</h3><ul>%s</ul></div>' % (E(h), ''.join('<li>%s</li>' % E(n) for n in names)) for h, names in t['cred'])
     vids = [v for v in VIDEOS if yt_id(v.get('youtube'))]
     videos = ''.join(
-        '<a class="video" href="https://www.youtube.com/watch?v=%s" target="_blank" rel="noopener"><div class="thumb" style="background-image:%surl(\'https://i.ytimg.com/vi/%s/hqdefault.jpg\'),linear-gradient(135deg,#d9cfbd,#c9bca6);background-size:cover;background-position:center"><i aria-hidden="true">▶</i></div><h3>%s</h3></a>'
-        % (yt_id(v['youtube']), ("url('https://i.ytimg.com/vi/%s/maxresdefault.jpg')," % yt_id(v['youtube'])) if i == 0 else '', yt_id(v['youtube']), E(v['titulo'])) for i, v in enumerate(vids))
+        '<a class="video" href="https://www.youtube.com/watch?v=%s" target="_blank" rel="noopener" data-yt="%s"><div class="thumb" style="background-image:%surl(\'https://i.ytimg.com/vi/%s/hqdefault.jpg\'),linear-gradient(135deg,#d9cfbd,#c9bca6);background-size:cover;background-position:center"><i aria-hidden="true">▶</i></div><h3>%s</h3></a>'
+        % (yt_id(v['youtube']), yt_id(v['youtube']), ("url('https://i.ytimg.com/vi/%s/maxresdefault.jpg')," % yt_id(v['youtube'])) if i == 0 else '', yt_id(v['youtube']), E(v['titulo'])) for i, v in enumerate(vids))
     tracks, players = '', ''
     for m in TRACKS:
         sp, ap = m.get('spotify', ''), m.get('apple', '')
@@ -253,6 +253,7 @@ def build_page(lang):
         if links:
             tracks += '<li><span>%s</span><span>%s</span></li>' % (E(m['titulo']), ' &nbsp;·&nbsp; '.join(links))
     lb = re.search(r'<div class="lb" id="lb" hidden>.*?</div>', src, re.S).group(0)
+    yt_js = next(x for x in re.findall(r'<script>.*?</script>', src, re.S) if ".video[data-yt]" in x)
     lb_js = next(x for x in re.findall(r'<script>.*?</script>', src, re.S) if "getElementById('lb')" in x)
     if lang == 'en':
         lb = lb.replace('"Cerrar"', '"Close"').replace('"Anterior"', '"Previous"').replace('"Siguiente"', '"Next"')
@@ -448,6 +449,7 @@ def build_page(lang):
 }})();
 </script>
 {lb}
+{yt_js}
 {lb_js}
 {beacon}
 </body>
