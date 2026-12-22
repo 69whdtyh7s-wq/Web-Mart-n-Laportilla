@@ -63,13 +63,14 @@ a:focus-visible,button:focus-visible{outline:1px solid var(--accent);outline-off
 .bar.scrolled .logo-mono{opacity:0;transform:translateY(-45%)}
 .bar.scrolled .logo-name{opacity:1;transform:none}
 .logo:hover{color:var(--accent)}
-.bar ul{display:flex;gap:.5rem 1.4rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
-.bar ul a{font:500 .7rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);transition:color .2s}
+.bar ul{display:flex;gap:.5rem 1.1rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.bar ul a{font:500 .7rem/1 var(--sans);letter-spacing:.15em;text-transform:uppercase;color:var(--muted);transition:color .2s}
 .bar ul a:hover{color:var(--fg)}
 @media (max-width:720px){
   .bar .logo{order:1}
   .bar .lang{order:2;margin-left:auto;margin-right:-.35rem}
-  .bar ul{order:3;width:100%;gap:.6rem 1.1rem}
+  .bar ul{order:3;width:100%;gap:.6rem .85rem}
+  .bar ul a{letter-spacing:.1em;font-size:.66rem}
 }
 
 .lang{display:flex;gap:.15rem}
@@ -364,6 +365,7 @@ html.js .sh.in::after{animation:lineGrow 1s .35s cubic-bezier(.22,.61,.36,1) for
       <li><a href="#servicios" data-i18n="nav_services">Servicios</a></li>
       <li><a href="#musica" data-i18n="nav_video">Música</a></li>
       <li><a href="#fotos" data-i18n="nav_photos">Fotos</a></li>
+      <li><a href="/prensa/" data-press>Press kit</a></li>
       <li><a href="#contacto" data-i18n="nav_contact">Contacto</a></li>
     </ul>
     <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es">ES</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="ca">CA</button><button type="button" data-lang="pt">PT</button></div>
@@ -847,7 +849,7 @@ window.IG = {
 <script>
 (function(){
   // La tarjeta de grabación lleva a la versión inglesa cuando la web está en inglés
-  function upd(){ var a = document.querySelector('a[href="/grabacion-de-bajo/"], a[href="/en/bass-recording/"]'); if (!a) return; a.setAttribute('href', document.documentElement.lang === 'en' ? '/en/bass-recording/' : '/grabacion-de-bajo/'); var pr = document.querySelector('a[data-press]'); if (pr) pr.setAttribute('href', document.documentElement.lang === 'en' ? '/en/press/' : '/prensa/'); }
+  function upd(){ var a = document.querySelector('a[href="/grabacion-de-bajo/"], a[href="/en/bass-recording/"]'); if (!a) return; a.setAttribute('href', document.documentElement.lang === 'en' ? '/en/bass-recording/' : '/grabacion-de-bajo/'); document.querySelectorAll('a[data-press]').forEach(function(pr){ pr.setAttribute('href', document.documentElement.lang === 'en' ? '/en/press/' : '/prensa/'); }); }
   document.addEventListener('langchange', upd); upd();
 })();
 </script>
