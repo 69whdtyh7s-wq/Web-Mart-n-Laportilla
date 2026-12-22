@@ -607,9 +607,10 @@ window.IG = {
   var LANGS = ['es','en','ca','pt'];
   function pick(){
     try { var saved = localStorage.getItem('lang'); if (LANGS.indexOf(saved) >= 0) return saved; } catch(e) {}
+    // Páginas en español: español por defecto (también para Googlebot y navegadores en inglés); solo catalán o portugués se auto-detectan. El inglés tiene sus propias URLs (/en/).
     var prefs = navigator.languages || [navigator.language || 'es'];
-    for (var i = 0; i < prefs.length; i++) { var c = String(prefs[i]).slice(0,2).toLowerCase(); if (LANGS.indexOf(c) >= 0) return c; }
-    return 'en';
+    var c = String(prefs[0]).slice(0,2).toLowerCase();
+    return (c === 'ca' || c === 'pt') ? c : 'es';
   }
   window.i18n = { lang: pick(), t: function(k){ return (DICT[window.i18n.lang] || DICT.es)[k]; } };
   function apply(){
