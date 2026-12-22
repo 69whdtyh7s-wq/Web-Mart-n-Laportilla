@@ -253,6 +253,27 @@ ca: Reservar sessió
 pt: Agendar sessão
 
 
+# ===== CLASES EN BARCELONA (zona Hospital Clínic) =====
+
+[c_loc_h]
+es: Clases de bajo en Barcelona, zona Hospital Clínic
+en: Bass lessons in Barcelona, Hospital Clínic area
+ca: Classes de baix a Barcelona, zona Hospital Clínic
+pt: Aulas de baixo em Barcelona, zona do Hospital Clínic
+
+[c_loc_p1]
+es: Las clases presenciales de bajo eléctrico son en Barcelona, en la zona del Hospital Clínic (Eixample), fáciles de combinar con el trabajo, la universidad o el transporte público. Son clases individuales, con tu bajo o con el mío, y si prefieres no desplazarte puedes dar la misma clase online.
+en: In-person electric bass lessons take place in Barcelona, in the Hospital Clínic area (Eixample), easy to combine with work, university or public transport. They are one-to-one, with your bass or mine, and if you'd rather not travel the same lesson can be taken online.
+ca: Les classes presencials de baix elèctric són a Barcelona, a la zona de l'Hospital Clínic (Eixample), fàcils de combinar amb la feina, la universitat o el transport públic. Són classes individuals, amb el teu baix o amb el meu, i si prefereixes no desplaçar-te pots fer la mateixa classe en línia.
+pt: As aulas presenciais de baixo elétrico são em Barcelona, na zona do Hospital Clínic (Eixample), fáceis de combinar com trabalho, universidade ou transporte público. São aulas individuais, com o seu baixo ou com o meu, e se preferir não se deslocar pode fazer a mesma aula online.
+
+[c_loc_p2]
+es: Como profesor de bajo trabajo con quien empieza de cero, con guitarristas que quieren pasarse al bajo, con músicos que tocan en grupos y quieren mejorar su groove, y con profesionales que preparan un proyecto o unas pruebas. En la primera clase vemos tu nivel y tus objetivos, y te propongo un plan de trabajo a tu medida.
+en: As a bass teacher I work with complete beginners, guitarists switching to bass, band musicians who want better groove, and professionals preparing a project or an audition. In the first lesson we look at your level and goals, and I suggest a plan tailored to you.
+ca: Com a professor de baix treballo amb qui comença de zero, amb guitarristes que volen passar-se al baix, amb músics de grups que volen millorar el groove i amb professionals que preparen un projecte o unes proves. A la primera classe veiem el teu nivell i els teus objectius, i et proposo un pla de treball a mida.
+pt: Como professor de baixo trabalho com quem começa do zero, com guitarristas que querem passar para o baixo, com músicos de banda que querem melhorar o groove e com profissionais que preparam um projeto ou uma audição. Na primeira aula vemos seu nível e seus objetivos, e proponho um plano sob medida.
+
+
 # ===== PREGUNTAS FRECUENTES =====
 
 [faq_title]
@@ -292,10 +313,10 @@ ca: On són les classes presencials?
 pt: Onde são as aulas presenciais?
 
 [ca3]
-es: En Barcelona. Al escribirme te indico la ubicación y los horarios disponibles.
-en: In Barcelona. When you get in touch I'll tell you the location and available times.
-ca: A Barcelona. Quan m'escriguis t'indico la ubicació i els horaris disponibles.
-pt: Em Barcelona. Quando você me escrever, indico o local e os horários disponíveis.
+es: En Barcelona, en la zona del Hospital Clínic (Eixample). Al escribirme te confirmo la dirección exacta y los horarios disponibles.
+en: In Barcelona, in the Hospital Clínic area (Eixample). When you get in touch I'll confirm the exact address and available times.
+ca: A Barcelona, a la zona de l'Hospital Clínic (Eixample). Quan m'escriguis et confirmo l'adreça exacta i els horaris disponibles.
+pt: Em Barcelona, na zona do Hospital Clínic (Eixample). Quando você me escrever, confirmo o endereço exato e os horários disponíveis.
 
 [cq4]
 es: ¿Cuánto cuesta una clase?
@@ -332,6 +353,43 @@ es: Escríbeme a info@martinlaportilla.com contándome tu nivel y qué te gustar
 en: Email me at info@martinlaportilla.com with your level and what you'd like to work on, and I'll suggest a time.
 ca: Escriu-me a info@martinlaportilla.com explicant-me el teu nivell i què t'agradaria treballar, i et proposo horari.
 pt: Escreva para info@martinlaportilla.com contando seu nível e o que gostaria de trabalhar, e eu proponho um horário.
+
+
+[cq7]
+es: ¿Puedo aprender bajo si nunca he tocado un instrumento?
+en: Can I learn bass if I've never played an instrument?
+ca: Puc aprendre baix si mai he tocat cap instrument?
+pt: Posso aprender baixo se nunca toquei um instrumento?
+
+[ca7]
+es: Sí. Empezamos con lo básico —postura, mano derecha e izquierda, tiempo y tus primeras líneas de bajo— y avanzamos a tu ritmo, siempre con canciones y ejercicios que te motiven.
+en: Yes. We start with the basics (posture, right and left hand, time and your first bass lines) and move at your pace, always with songs and exercises that keep you motivated.
+ca: Sí. Comencem amb el bàsic —postura, mà dreta i esquerra, temps i les teves primeres línies de baix— i avancem al teu ritme, sempre amb cançons i exercicis que et motivin.
+pt: Sim. Começamos pelo básico —postura, mão direita e esquerda, tempo e suas primeiras linhas de baixo— e avançamos no seu ritmo, sempre com músicas e exercícios que motivem você.
+
+[cq8]
+es: ¿Necesito tener un bajo para empezar?
+en: Do I need my own bass to start?
+ca: He de tenir un baix per començar?
+pt: Preciso ter um baixo para começar?
+
+[ca8]
+es: En las clases presenciales puedes usar mi bajo. En las online sí necesitas el tuyo; si estás pensando en comprarlo, te aconsejo qué modelo y qué cuerdas elegir.
+en: In in-person lessons you can use my bass. For online lessons you need your own; if you're thinking of buying one, I can advise you on which model and strings to choose.
+ca: A les classes presencials pots fer servir el meu baix. A les en línia sí que necessites el teu; si estàs pensant a comprar-ne un, t'aconsello quin model i quines cordes triar.
+pt: Nas aulas presenciais você pode usar o meu baixo. Nas online precisa do seu; se estiver pensando em comprar um, aconselho qual modelo e quais cordas escolher.
+
+[cq9]
+es: Toco la guitarra, ¿puedo pasarme al bajo?
+en: I play guitar, can I switch to bass?
+ca: Toco la guitarra, puc passar-me al baix?
+pt: Toco guitarra, posso passar para o baixo?
+
+[ca9]
+es: Sí, y es muy habitual. Aprovechamos lo que ya sabes de música y nos centramos en lo propio del bajo: técnica, tiempo, groove y cómo funcionar con la batería en una banda.
+en: Yes, and it's very common. We build on what you already know about music and focus on what's specific to bass: technique, time, groove and how to lock in with the drums in a band.
+ca: Sí, i és molt habitual. Aprofitem el que ja saps de música i ens centrem en el propi del baix: tècnica, temps, groove i com funcionar amb la bateria en una banda.
+pt: Sim, e é muito comum. Aproveitamos o que você já sabe de música e focamos no que é próprio do baixo: técnica, tempo, groove e como funcionar com a bateria numa banda.
 
 
 # ===== ¿HABLAMOS? =====
