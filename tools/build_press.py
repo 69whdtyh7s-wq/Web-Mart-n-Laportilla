@@ -70,9 +70,9 @@ T = {
                                ('En la escena española', ['Silvia Pérez Cruz', 'Rita Payés', 'Marco Mezquida', 'Juan Gómez «Chicuelo»', 'José Reinoso', 'Albert Bover', 'Ernesto Aurignac', 'Raynald Colom'])],
   h_proj='Proyectos', h_jaco='Portrait of Jaco',
   jaco='Proyecto propio de Martín, estrenado en 2026 y dedicado a la música de Jaco Pastorius. Con Lluc Casares, Antonio Mazzei, David Xirgu y Juan Berbín.',
-  h_music='Música', h_watch='Vídeos', h_listen='Más temas', h_gear='Equipo', gear_note="Martín es artista oficial de D'Addario.",
+  h_music='Música', h_watch='Vídeos', h_listen='Más temas', h_gear='Equipo', gear_note="Martín es artista oficial de D'Addario y está abierto a colaborar con constructores de instrumentos, amplificadores y pedales.",
   h_photos='Fotos', photos_note='Descarga las fotos en alta resolución para prensa y promoción.', dl='Descargar', hires='Alta resolución', webres='Resolución web',
-  h_contact='Contacto', contact_note='Contratación, prensa y colaboraciones.', web='Web',
+  h_contact='Contacto', contact_note='Contratación, prensa, endorsements y colaboraciones.', web='Web',
   h_services='Servicios', services=[('Grabación remota de bajo', '/grabacion-de-bajo/'), ('Clases de bajo', '/clases-de-bajo/')],
   alt=['Martín Laportilla tocando el bajo al aire libre', 'Martín Laportilla grabando el bajo en estudio', 'Martín Laportilla en directo con Saulo Fernandes junto al mar',
        'Martín Laportilla con Quintero', 'Martín Laportilla tocando el bajo al aire libre'],
@@ -93,9 +93,9 @@ T = {
                                ('On the Spanish scene', ['Silvia Pérez Cruz', 'Rita Payés', 'Marco Mezquida', 'Juan Gómez “Chicuelo”', 'José Reinoso', 'Albert Bover', 'Ernesto Aurignac', 'Raynald Colom'])],
   h_proj='Projects', h_jaco='Portrait of Jaco',
   jaco="Martín's own project, launched in 2026 and devoted to the music of Jaco Pastorius. With Lluc Casares, Antonio Mazzei, David Xirgu and Juan Berbín.",
-  h_music='Music', h_watch='Watch', h_listen='More tracks', h_gear='Gear', gear_note="Martín is an official D'Addario artist.",
+  h_music='Music', h_watch='Watch', h_listen='More tracks', h_gear='Gear', gear_note="Martín is an official D'Addario artist and is open to collaborating with makers of basses, amplifiers and effects.",
   h_photos='Photos', photos_note='Download high-resolution photos for press and promotion.', dl='Download', hires='High resolution', webres='Web resolution',
-  h_contact='Contact', contact_note='Bookings, press and collaborations.', web='Website',
+  h_contact='Contact', contact_note='Bookings, press, endorsements and collaborations.', web='Website',
   h_services='Services', services=[('Remote bass recording', '/en/bass-recording/'), ('Bass lessons', '/clases-de-bajo/')],
   alt=['Martín Laportilla playing bass outdoors', 'Martín Laportilla recording bass in the studio', 'Martín Laportilla live with Saulo Fernandes by the sea',
        'Martín Laportilla with Quintero', 'Martín Laportilla playing bass outdoors'],
@@ -561,7 +561,7 @@ ul{{list-style:none;margin:0;padding:0}}
   </div>
   <div>
    <div class="sect"><h2>{E(t['h_proj'])}</h2><ul class="proj">{proj}</ul></div>
-   <div class="sect"><h2>{E(t['h_gear'])}</h2><ul class="gear">{gear}</ul></div>
+   <div class="sect"><h2>{E(t['h_gear'])}</h2><ul class="gear">{gear}</ul><p style="margin:1.6mm 0 0;font-size:6.8pt;line-height:1.4;color:#6f6758">{E(t['gear_note'])}</p></div>
    {vid_html}
   </div>
  </div>
